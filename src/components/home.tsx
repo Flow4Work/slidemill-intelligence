@@ -1,80 +1,34 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
-import {ChevronLeft,ChevronRight,X} from 'lucide-react';
+import {X} from 'lucide-react';
 import {useApp} from './context';
 import shared from './home-dashboard.module.css';
 import s from './home-profit-style.module.css';
-import {GrowthGoalChart} from './home-growth-goal-chart';
+import {EmergingDemand} from './emerging-demand';
+import {HomeSearchDemand} from './home-search-demand';
+import {HomeProductBenchmark} from './home-product-benchmark';
 import {HomeSearchInterest} from './home-search-interest';
 import {HomeReviewList} from './reviews';
 import {HomeCompetitorBenchmark} from './home-competitor-benchmark';
 import {HomeGrowthChat} from './home-growth-chat';
 import snapshot from '../../public/data/growth-performance.json';
-import {EmergingDemand} from './emerging-demand';
 export {Activity} from './home-activity';
-const fmt=(n:number)=>Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(n);
+/* Overview cards (user, 2026-12-27: 6127 design): Google Trends demand (top-left), top slideshow searches (top-middle),
+   product benchmark + slideshow search demand (top-right). Replaces the Acquisition mix and Growth KPI cards. */
 export function Home(){
  const {lang,records}=useApp();const ko=lang==='ko',t=(en:string,kr:string)=>ko?kr:en;
- const [d,setD]=useState(snapshot),[active,setActive]=useState(0);
+ const [d,setD]=useState(snapshot);
  const dialog=useRef<HTMLDialogElement>(null);
  useEffect(()=>{let live=true;fetch('/data/growth-performance.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{if(live&&v?.months?.length&&v?.channels?.length)setD(v)}).catch(()=>{});return()=>{live=false}},[]);
- const months=[...d.months].sort((a,b)=>a.period.localeCompare(b.period)),latest=months.at(-1)!,prev=months.at(-2);
  const channels=(d.channels as [string,string,number][]).filter(c=>typeof c[2]==='number'&&Number.isFinite(c[2])&&c[2]>0).sort((a,b)=>Number(b[2])-Number(a[2]));
  const search=Number(channels.find(c=>c[0]==='Search')?.[2]??0);
- const channelTotal=channels.reduce((sum,c)=>sum+Number(c[2]),0);
- const channelLabels:Record<string,[string,string]>={Search:['Search','검색'],Direct:['Direct','직접 방문'],Referrals:['Referrals','추천 링크'],Email:['Email','이메일'],Social:['Social','소셜 미디어'],'Generative AI':['Generative AI','생성형 AI'],'Paid search':['Paid search','유료 검색'],Affiliate:['Affiliate','제휴'],Display:['Display','디스플레이']};
- // Acquisition target is a proposed planning target, not a company-reported KPI.
- const visitBaseline=Number((d as any).baselineVisits??months.at(-2)?.visits??latest.visits);
- const visitTarget=Number((d as any).targets?.visits??Math.round(visitBaseline*1.3));
- const visitGoal=visitBaseline>0?((visitTarget/visitBaseline-1)*100).toFixed(1):'';
- const bounce=typeof d.engagement?.bounceRate==='number'&&Number.isFinite(d.engagement.bounceRate)&&d.engagement.bounceRate>0?d.engagement.bounceRate:null;
- const bounceTarget=Number((d as any).targets?.bounceRate??30);
- const percent=(v:number|null)=>v===null?'—':v.toFixed(1)+'%';
- const change=(v:number|null,target:number)=>v===null?'—':(target-v>0?'+':'')+(target-v).toFixed(1)+' pp';
- const insights=[
- {title:t('User acquisition','사용자 유입'),period:t(latest.period.replace('-','.')+' · Traffic estimate',latest.period.replace('-','.')+' · 트래픽 추정'),value:latest.visits>0?fmt(latest.visits):'—',status:'',target:fmt(visitTarget),goal:visitGoal?'+'+visitGoal+'%':'',source:d.source},
- {title:t('Bounce rate','이탈률'),period:d.period.replace('-','.')+' · '+t('External estimate','외부 추정'),value:percent(bounce),status:'',target:bounceTarget.toFixed(1)+'%',goal:'',source:d.crosscheck||d.source}
- ];
- const insight=insights[active];
- /* The scale ends exactly at the proposed target, so this card's end label and the KPI chart always read the same Target number. */
- const axisMax=visitTarget>0?visitTarget:Math.max(latest.visits,prev?.visits??0,1); const ratio=prev?Math.min(100,prev.visits/axisMax*100):0;
+ const bounce=typeof d.engagement?.bounceRate==='number'&&Number.isFinite(d.engagement?.bounceRate)&&d.engagement.bounceRate>0?d.engagement.bounceRate:null;
  return <div className={shared.home+' '+s.home} data-overview-shell>
  <header className={s.heading}><h1>{t('Growth overview','성장 개요')}</h1></header>
  <div className={s.top} data-overview-grid>
-   <EmergingDemand/>
-  <section className={s.card} data-acquisition-mix>
-   <div className={s.head}><h2>{t('Acquisition mix','유입 채널 구성')}</h2><div className={s.summaryMeta}><a className={s.summarySource} href={d.source} target="_blank" rel="noreferrer" title={t('Channel distribution source: Vaneform','유입 채널 비중 출처: Vaneform')}><img src="/brands/vaneform.png" width={12} height={12} alt="" aria-hidden="true"/>Vaneform</a><a className={s.period} href={d.source} target="_blank" rel="noreferrer" title={t('External traffic estimate: Vaneform','외부 트래픽 추정치: Vaneform')}>{d.period.replace('-','.')} {t('Est.','추정')}</a></div></div>
-   <div className={s.channelHero}><strong>{channels.length?search.toFixed(1)+'%':'—'}</strong><span>{t('Search traffic','검색 유입')}</span></div>
-   <div className={s.channelList}>
-    {channels.length?channels.map(([en,kr,value])=>{const name=String(en),label=channelLabels[name];return <div className={s.channelRow} key={name}><span>{label?t(label[0],label[1]):t(name,String(kr))}</span><div className={s.channelTrack} aria-hidden="true"><i style={{width:Math.min(100,Number(value))+'%'}}/></div><strong>{Number(value).toFixed(1)}%</strong></div>}):<div className={s.channelRow}><span>{t('Standalone domain not yet indexed','신규 도메인 미집계')}</span><div className={s.channelTrack} aria-hidden="true"><i style={{width:'0%'}}/></div><strong>—</strong></div>}
-   </div>
-    <div className={s.channelTotal}><span>{t('Total','전체 유입')}</span><strong>{channels.length?Number(channelTotal.toFixed(1))+'%':'—'}</strong></div>
-  </section>
-  <section className={s.pattern+' '+s.kpiGoal} data-growth-pattern aria-label={t('Growth metrics','성장 지표')}>
-   <div className={s.patternHead}><span className={s.kpiTitleGroup}><h2>{insight.title}</h2>{active===0&&<a className={s.kpiSourceTiny} href={insight.source} target="_blank" rel="noreferrer" title={insight.period}>{t("Est.","추정")}</a>}</span><div><button aria-label={t('Previous insight','이전 지표')} onClick={()=>setActive(v=>(v+1)%2)}><ChevronLeft size={14}/></button><span>{active+1} / 2</span><button aria-label={t('Next insight','다음 지표')} onClick={()=>setActive(v=>(v+1)%2)}><ChevronRight size={14}/></button></div></div>
-   {/* First KPI slide = measured series + proposed target (GrowthGoalChart). Never swap it for a static bar; a store install tier (5M+, 10M+) is not a target. Rule: factory AGENTS.md "Store-metric Overview rules". */}
-   {active===0?<><div className={s.kpiHeadline}><div className={s.kpiValue} aria-live="polite">{insight.value}</div></div><GrowthGoalChart months={months} target={visitTarget} targetLabel={Intl.NumberFormat("en-US",{notation:"compact",maximumFractionDigits:1}).format(visitTarget)} goal={insight.goal} ko={ko}/></>:
-    <div className={s.bounceCompare} data-bounce-target>
-     <div className={s.compareRing}>
-      <a className={s.compareCaption} href={insight.source} target="_blank" rel="noreferrer" title={insight.period}>{d.period.replace('-','.')} {t('Est.','추정')}</a>
-      <svg viewBox="0 0 124 124" role="img" aria-label={t('Current bounce rate '+percent(bounce),'현재 이탈률 '+percent(bounce))}>
-       <circle cx="62" cy="62" r="53" fill="none" stroke="#363636" strokeWidth="9"/>
-       {bounce!==null&&<circle cx="62" cy="62" r="53" pathLength="100" fill="none" stroke="#F2A65A" strokeWidth="9" strokeDasharray={Math.max(0,Math.min(100,bounce))+' 100'} transform="rotate(-90 62 62)" strokeLinecap="round"/>}
-       <text x="62" y="62" dy=".35em" textAnchor="middle" className={s.ringNumber} style={{fill:"#F2A65A"}}>{percent(bounce)}</text>
-      </svg>
-     </div>
-     <div className={s.compareChange}><span aria-hidden="true">→</span><strong>{change(bounce,bounceTarget)}</strong></div>
-     <div className={s.compareRing}>
-      <span className={s.compareCaption}>{t('Proposed target','제안 목표')}</span>
-      <svg viewBox="0 0 124 124" role="img" aria-label={t('Target bounce rate '+bounceTarget.toFixed(1)+'%','목표 이탈률 '+bounceTarget.toFixed(1)+'%')}>
-       <circle cx="62" cy="62" r="53" fill="none" stroke="#363636" strokeWidth="9"/>
-       <circle cx="62" cy="62" r="53" pathLength="100" fill="none" stroke="#7AA8FF" strokeWidth="9" strokeDasharray={bounceTarget+" 100"} transform="rotate(-90 62 62)" strokeLinecap="round"/>
-       <text x="62" y="62" dy=".35em" textAnchor="middle" className={s.ringNumber} style={{fill:"#7AA8FF"}}>{bounceTarget.toFixed(1)}%</text>
-      </svg>
-     </div>
-    </div>}
-
-  </section>
+  <EmergingDemand/>
+  <HomeSearchDemand ko={ko}/>
+  <HomeProductBenchmark ko={ko}/>
  </div>
  <div className={s.bottom}><HomeReviewList/><section className={s.roadmapSlot}><HomeCompetitorBenchmark ko={ko}/></section><HomeGrowthChat search={search} bounce={bounce}/></div>
  <dialog ref={dialog} className={s.dialog} onClick={e=>{if(e.target===e.currentTarget)dialog.current?.close()}}><div className={s.dialogHead}><strong>{t('Performance details','성장 실적 상세')}</strong><button aria-label={t('Close','닫기')} onClick={()=>dialog.current?.close()}><X size={19}/></button></div><HomeSearchInterest records={records} lang={lang}/></dialog>

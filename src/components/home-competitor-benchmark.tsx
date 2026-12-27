@@ -13,13 +13,13 @@ export function HomeCompetitorBenchmark({ko}:{ko:boolean}){
  const scale=Math.max(...rows.map(r=>Math.abs(Math.log2(r.visits/refVisits))),1);
  const searchLabel=t('Percentage of all visits that come from search engines.','전체 방문 중 검색 엔진을 통해 유입된 방문의 비율입니다.');
  return <section className={s.card} data-competitor-benchmark>
-  <div className={s.header}><h2>{t('Competitor traffic','경쟁사 트래픽')}</h2><a className={s.source} href={base.source||'https://vaneform.com/'} target="_blank" rel="noreferrer"><img src="/brands/vaneform.png" width={12} height={12} alt=""/> Vaneform <span title={t('Traffic estimate','트래픽 추정치')}>{String((data as any).period||'').replace('-','.')} {t('Est.','추정')}</span></a></div>
+  <div className={s.header}><h2>{t('Competitor traffic','경쟁사 트래픽')}</h2><a className={s.source} href={base.source||'https://vaneform.com/'} target="_blank" rel="noreferrer"><img src="/brands/vaneform.png" width={12} height={12} alt=""/> Vaneform <span title={t('Traffic estimate','트래픽 추정치')}>{String((base.visits>0?(data as any).period:(rows[0]?.period||(data as any).period))||'').replace('-','.')} {t('Est.','추정')}</span></a></div>
   <div className={s.content}>
-   <div className={s.summary}><span className={s.summaryLabel}>{t('Slidemill monthly visits','Slidemill 월간 방문')}</span><strong>{base.visits>0?compact(base.visits):t('Not indexed','미집계')}</strong></div>
+   {base.visits>0&&<div className={s.summary}><span className={s.summaryLabel}>{t('Slidemill monthly visits','Slidemill 월간 방문')}</span><strong>{compact(base.visits)}</strong></div>}
    <div className={s.chartWrap}>
-    <div className={s.chart} aria-label={t('Logarithmic visit ratio versus Slidemill','Slidemill 대비 방문 배수 로그 척도')}>
+    <div className={s.chart} aria-label={base.visits>0?t('Logarithmic visit ratio versus Slidemill','Slidemill 대비 방문 배수 로그 척도'):t('Logarithmic visit ratio versus a 250K reference','250K 기준 방문 배수 로그 척도')}>
      <div className={s.tableHead}><div className={s.colName}>{t('Platform','플랫폼')}</div>
-     <div className={s.axis}><span title={t('Slidemill is the baseline; bars show logarithmic visit ratios.','Slidemill 기준 방문 배수의 로그 척도입니다.')}>{t('Baseline','자사 기준')}</span></div>
+     <div className={s.axis}><span title={base.visits>0?t('Slidemill is the baseline; bars show logarithmic visit ratios.','Slidemill 기준 방문 배수의 로그 척도입니다.'):t('Slidemill is not indexed yet; bars show logarithmic visit ratios versus a 250K reference.','Slidemill은 아직 미집계라 250K 기준 방문 배수의 로그 척도입니다.')}>{base.visits>0?t('Baseline','자사 기준'):t('vs 250K','250K 기준')}</span></div>
      <div className={s.colVisits}>{t('Visits','월간 방문')}</div>
      <div className={s.colDelta}>{t('Gap','차이')}</div>
      <div className={s.colSearch}><TooltipProvider delayDuration={150}><Tooltip><TooltipTrigger type="button" className={s.searchTrigger} aria-label={t('About search traffic share','검색 유입률 설명')}>{t('Search %','검색 유입률')}<svg aria-hidden="true" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><circle cx="6" cy="6" r="5"/><path d="M6 5.3v3M6 3.3v.7" strokeLinecap="round"/></svg></TooltipTrigger><TooltipContent side="top" align="end" sideOffset={8} collisionPadding={12} className={s.searchTooltip}>
@@ -30,7 +30,7 @@ export function HomeCompetitorBenchmark({ko}:{ko:boolean}){
      </TooltipContent></Tooltip></TooltipProvider></div></div>
      <div className={s.rows}>
       {rows.map(r=>{
-       const change=base.visits>0?r.visits-base.visits:null,width=Math.abs(Math.log2(r.visits/refVisits))/scale*48;
+       const change=r.visits-refVisits,width=Math.abs(Math.log2(r.visits/refVisits))/scale*48;
        return <div className={s.row} key={r.name}>
         <a className={s.name} href={r.source} target="_blank" rel="noreferrer" title={r.name+' · Vaneform · '+String((data as any).period||'')+' · estimated'}>{r.name}</a>
         <div className={s.track} aria-hidden="true"><i style={{width:width+'%',left:change===null||change>=0?'50%':undefined,right:change!==null&&change<0?'50%':undefined}} data-positive={change===null||change>=0}/></div>

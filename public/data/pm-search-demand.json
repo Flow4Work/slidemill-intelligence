@@ -1,0 +1,100 @@
+{
+ "checkedAt": "2026-12-27",
+ "source": "Google Keyword Planner",
+ "sourceUrl": "https://www.wordstream.com/keywords",
+ "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-27",
+ "geo": "US",
+ "unit": "monthly searches",
+ "unitKo": "월평균 검색량",
+ "title": {
+  "en": "Top Slideshow Searches",
+  "ko": "인기 슬라이드쇼 검색어"
+ },
+ "note": "U.S. slideshow-maker searches (avg. per month).",
+ "rows": [
+  {
+   "keyword": "slideshow maker",
+   "keywordKo": "슬라이드쇼 메이커",
+   "volume": 14800,
+   "display": "14,800"
+  },
+  {
+   "keyword": "instagram carousel",
+   "keywordKo": "인스타그램 캐러셀",
+   "volume": 9900,
+   "display": "9,900"
+  },
+  {
+   "keyword": "ai slideshow generator",
+   "keywordKo": "AI 슬라이드쇼 생성기",
+   "volume": 5400,
+   "display": "5,400"
+  },
+  {
+   "keyword": "ai slideshow maker",
+   "keywordKo": "AI 슬라이드쇼 메이커",
+   "volume": 3600,
+   "display": "3,600"
+  },
+  {
+   "keyword": "slideshow app",
+   "keywordKo": "슬라이드쇼 앱",
+   "volume": 2900,
+   "display": "2,900"
+  },
+  {
+   "keyword": "free slideshow maker",
+   "keywordKo": "무료 슬라이드쇼 메이커",
+   "volume": 2400,
+   "display": "2,400"
+  },
+  {
+   "keyword": "tiktok slideshow",
+   "keywordKo": "틱톡 슬라이드쇼",
+   "volume": 1000,
+   "display": "1,000"
+  },
+  {
+   "keyword": "tiktok carousel",
+   "keywordKo": "틱톡 캐러셀",
+   "volume": 390,
+   "display": "390"
+  },
+  {
+   "keyword": "ai carousel generator",
+   "keywordKo": "AI 캐러셀 생성기",
+   "volume": 140,
+   "display": "140"
+  },
+  {
+   "keyword": "tiktok slideshow maker",
+   "keywordKo": "틱톡 슬라이드쇼 메이커",
+   "volume": 50,
+   "display": "50"
+  }
+ ],
+ "excluded": [
+  {
+   "keyword": "slideshow creator",
+   "volume": 14800,
+   "reason": "WordStream returns the same 14,800 volume for the exact synonym 'slideshow maker'; listed once."
+  },
+  {
+   "keyword": "canva slideshow maker",
+   "volume": 14800,
+   "reason": "Brand term (Canva)."
+  },
+  {
+   "keyword": "how to make a slideshow on tiktok",
+   "volume": 5400,
+   "reason": "Informational how-to question; the card lists product and category searches."
+  },
+  {
+   "keyword": "create video from photos",
+   "volume": 4400,
+   "reason": "Generic slideshow-of-photos video term, not the TikTok/Instagram slideshow category."
+  }
+ ],
+ "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-27 (seeds: slideshow maker, ai slideshow maker, tiktok slideshow, tiktok slideshow maker, instagram carousel, ai carousel generator, carousel generator, tiktok carousel, ai reels, faceless video, ugc ads, ai video generator, instagram reels, auto post tiktok). Category terms only; no brand names.",
+ "show": 7
+}

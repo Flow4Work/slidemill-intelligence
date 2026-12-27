@@ -108,7 +108,7 @@
 .channelList{display:grid;gap:5px}
 .channelRow{display:grid;grid-template-columns:88px minmax(0,1fr) 43px;align-items:center;gap:8px;font-size:11px;line-height:15px}
 .channelRow>span{white-space:nowrap}
-.channelRow>strong{text-align:right;font-size:11px;font-weight:500;font-variant-numeric:tabular-nums}
+.channelRow>strong,.channelValue{text-align:right;font-size:11px;font-weight:500;font-variant-numeric:tabular-nums}
 .channelTrack{height:8px;background:var(--db-track);border-radius:4px;overflow:hidden}
 .channelTrack i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#ff8c90,#ed1c24)}
 .channelTotal{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--db-border);padding-top:6px;margin-top:3px;font-size:11px;color:var(--db-muted)}
@@ -134,7 +134,7 @@
 .summaryMeta .summarySource{gap:4px;border:0;padding:0}
 .summaryMeta .summarySource img{width:12px;height:12px;object-fit:contain;flex:none;display:block}
 .summaryMeta .period{border-left:1px solid var(--db-border);padding-left:8px}
-.summaryMeta .summarySource:hover,.summaryMeta .period:hover{color:var(--db-text);text-decoration:underline}
+.summaryMeta a.summarySource:hover,.summaryMeta .period:hover{color:var(--db-text);text-decoration:underline}
 @media(max-width:360px){.summaryMeta{gap:5px}.summaryMeta .period{padding-left:5px}.summaryMeta .summarySource,.summaryMeta .period{font-size:9px}}
 
 /* Match acquisition summary metadata and align channel values by their first digit. */
@@ -184,6 +184,14 @@
 .top .channelRow{font-size:11px;line-height:15px}
 .top .channelTrack{height:7px}
 .top .channelTotal{margin-top:2px;padding-top:5px}
+.top .overviewFooter{margin:auto 0 0;padding-top:7px;border-top:1px solid var(--db-border);color:var(--db-muted);line-height:17px}
+.top .overviewFooter{font-size:11px}
+.top>[data-search-demand] .head{flex-wrap:wrap;gap:2px 10px}
+.top>[data-search-demand] .head h2{word-break:keep-all}
+@media(min-width:721px) and (max-width:1020px){
+ .top{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .top>.kpiGoal{grid-column:1/-1}
+}
 .kpiGoal .patternHead{font-size:11px;color:#aaa}
 .kpiGoal .patternHead h2{color:#fafafa;min-width:0}
 .kpiGoal .patternHead>div{flex:none;white-space:nowrap}
@@ -365,7 +373,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
 .top .channelHero span{font-size:12px}
 .top>section[data-acquisition-mix] .channelList{grid-template-columns:minmax(78px,max-content) minmax(0,1fr) 44px;gap:3px 10px;flex:1 1 auto}
 .top .channelRow{font-size:12px;line-height:16px}
-.top .channelRow>strong{font-size:12px;text-align:right}
+.top .channelRow>strong,.top .channelValue{font-size:12px;text-align:right}
 .top .channelTrack{height:7px}
 .top>section[data-acquisition-mix] .channelTotal{min-height:27px;padding:6px 0 0;font-size:12px}
 .top>section[data-acquisition-mix] .channelTotal>strong{font-size:12px}
@@ -378,7 +386,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
 @media(min-width:721px) and (max-height:850px){
  .top>.card,.top>.pattern.kpiGoal{--overview-pad:15px;gap:4px}
  .top .channelRow{line-height:13px;font-size:11px}
- .top .channelRow>strong{font-size:11px}
+ .top .channelRow>strong,.top .channelValue{font-size:11px}
  .top>section[data-acquisition-mix] .channelList{gap:2px 8px}
  .top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}
 }
@@ -388,7 +396,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
  .top .summaryMeta{margin-left:auto}
  .top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}
  .top>section[data-acquisition-mix] .channelList{grid-template-columns:minmax(65px,max-content) minmax(0,1fr) 39px;column-gap:5px}
- .top .channelRow,.top .channelRow>strong{font-size:10px}
+ .top .channelRow,.top .channelRow>strong,.top .channelValue{font-size:10px}
 }
 @media(max-width:720px){.top>.card,.top>.pattern.kpiGoal{--overview-pad:16px}.top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}}
 
@@ -396,8 +404,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
    page stays one screen even when Vaneform reports more than seven acquisition channels. Extra channel rows share
    the same card height instead of stretching it. */
 @media(min-width:1101px){
- .top{grid-template-rows:280px}
- .top>.card,.top>.pattern.kpiGoal{height:280px;min-height:280px}
+ .top>.card,.top>.pattern.kpiGoal{min-height:280px}
  .top>section[data-acquisition-mix] .channelList{flex:1 1 0;min-height:0;grid-auto-rows:minmax(0,1fr);align-content:stretch;gap:2px 10px;overflow:hidden}
  .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow{font-size:11.5px;line-height:14px}
  .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow>strong{font-size:11.5px}
@@ -407,8 +414,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
  .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(10)) .channelRow>strong{font-size:10.5px}
 }
 @media(min-width:1101px) and (max-height:850px){
- .top{grid-template-rows:244px}
- .top>.card,.top>.pattern.kpiGoal{height:244px;min-height:244px}
+ .top>.card,.top>.pattern.kpiGoal{min-height:244px}
  .top>section[data-acquisition-mix] .channelList{gap:1px 8px}
  .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow{font-size:10.5px;line-height:12px}
  .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow>strong{font-size:10.5px}
