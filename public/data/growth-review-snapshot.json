@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "ratings": [
     {
       "companyId": "slidemill",
@@ -65,5 +65,166 @@
       "collectedAt": "2026-12-26"
     }
   ],
-  "reviews": []
+  "reviews": [
+    {
+      "id": "tp-6a93489f",
+      "company": "ReelFarm",
+      "companyId": "reelfarm",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a93489f438b5e688d335016",
+      "rating": 1,
+      "titleI18n": [
+        "Complete scam",
+        "완전한 사기"
+      ],
+      "summary": [
+        "Alleges the founder admitted to years of 30% churn, says the accounts they tested produced no sales, and calls the product a scam.",
+        "창업자가 수년간 이탈률 30%를 인정했다고 주장하며, 테스트한 계정들이 판매를 하나도 못 냈다고 말하고 제품을 사기라고 부른다."
+      ]
+    },
+    {
+      "id": "tp-6adef206",
+      "company": "Postdom",
+      "companyId": "postdom",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6adef206a25e5c2a2cf24dcc",
+      "rating": 5,
+      "titleI18n": [
+        "Saves me so much time",
+        "시간을 엄청나게 아껴줘요"
+      ],
+      "summary": [
+        "A Shopify seller says Postdom produced a whole month of posts in one morning, that their videos get many views and sales are up.",
+        "쇼피파이 판매자가 Postdom으로 한나절 만에 한 달치 게시물을 만들었고, 영상 조회수가 많이 나오며 매출도 올랐다고 말한다."
+      ]
+    },
+    {
+      "id": "g2-postdom-1",
+      "company": "Postdom",
+      "companyId": "postdom",
+      "topic": "value",
+      "url": "https://www.g2.com/products/postdom/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Amazing AI Video Creation and Scheduling Across Social Accounts",
+        "소셜 계정 전반의 AI 콘텐츠 생성·예약 게시가 훌륭해요"
+      ],
+      "summary": [
+        "A verified small-business user in financial services runs five businesses on Postdom, saying it creates and schedules content across social accounts automatically; the one dislike is wanting more social account connections.",
+        "금융업 소규모 사업자 인증 사용자는 Postdom으로 5개 사업을 운영하며 콘텐츠 생성과 소셜 계정 예약 게시를 자동화한다고 말한다. 아쉬운 점은 소셜 계정 연동이 더 많았으면 한다는 것."
+      ]
+    },
+    {
+      "id": "tp-6980b40e",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6980b40e8f2665b2e4147050",
+      "rating": 5,
+      "titleI18n": [
+        "Great product, even better direction",
+        "제품도 좋고 방향성은 더 좋아요"
+      ],
+      "summary": [
+        "Keeps the subscription for its custom templates, AI images inside carousels, direct publishing to LinkedIn, TikTok and Instagram, and n8n-ready API.",
+        "커스텀 템플릿, 캐러셀에 AI 이미지 추가, 링크드인·틱톡·인스타그램 직접 게시, n8n 연동 API 때문에 구독을 유지한다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-69736014",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/697360144cf4eda706db7b50",
+      "rating": 5,
+      "titleI18n": [
+        "Amazing and really helpful tool for…",
+        "정말 유용한 도구예요"
+      ],
+      "summary": [
+        "Uses PostNitro every day; the AI features and ready-made templates cut post creation to a few minutes and save money.",
+        "매일 PostNitro를 쓰며 AI 기능과 기본 템플릿 덕분에 게시물을 몇 분 만에 만들고 비용도 아낀다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-690cf5e3",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/690cf5e3c6568e4eb3ca093d",
+      "rating": 5,
+      "titleI18n": [
+        "Great platform, saves me a lot of time! And the founder is approachable.",
+        "시간을 많이 아껴주는 플랫폼, 창업자도 친근해요"
+      ],
+      "summary": [
+        "Uses the platform and API with n8n to automate carousel creation; the one thing to improve is more design customization.",
+        "플랫폼과 API를 n8n과 연결해 캐러셀 제작을 자동화한다고 말한다. 아쉬운 점은 디자인 커스터마이징이 더 많았으면 한다는 것."
+      ]
+    },
+    {
+      "id": "tp-68e3cd09",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/68e3cd095130052326d03420",
+      "rating": 5,
+      "titleI18n": [
+        "Great product and outstanding support services!",
+        "좋은 제품과 훌륭한 지원"
+      ],
+      "summary": [
+        "Found it easy to use and says a real human answered a support request immediately and even fixed a template.",
+        "사용법이 쉽고, 문의에 사람이 바로 답해 템플릿까지 고쳐줬다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-68e62dda",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/68e62dda84a42bf0e8797bb0",
+      "rating": 5,
+      "titleI18n": [
+        "Made a stunning carousel on my first attempt",
+        "첫 시도에 멋진 캐러셀을 만들었어요"
+      ],
+      "summary": [
+        "Says the interface felt natural and produced a professional-looking LinkedIn carousel on the first try.",
+        "인터페이스가 자연스럽게 느껴졌고 첫 시도에 전문가 수준의 링크드인 캐러셀을 만들었다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-68e4ba08",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/68e4ba08fd03cb5be3936151",
+      "rating": 5,
+      "titleI18n": [
+        "Used a year: simplified my workflow and made carousel quality much better",
+        "1년 사용: 워크플로가 단순해지고 캐러셀 품질이 좋아졌어요"
+      ],
+      "summary": [
+        "A one-year user says the platform simplified the workflow and raised carousel quality, and that the team is very responsive.",
+        "1년째 쓴 사용자가 워크플로가 단순해지고 캐러셀 품질이 좋아졌으며 팀 응답도 빠르다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-68e3dea9",
+      "company": "PostNitro",
+      "companyId": "postnitro",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/68e3dea97e1ec47660c5d43f",
+      "rating": 5,
+      "titleI18n": [
+        "Awesome tool and team",
+        "훌륭한 도구와 팀"
+      ],
+      "summary": [
+        "An early user loves the tool, and their agency has started using its API for clients.",
+        "초기 사용자가 도구를 매우 좋아하며, 운영하는 에이전시에서도 고객용으로 API를 쓰기 시작했다고 말한다."
+      ]
+    }
+  ]
 }

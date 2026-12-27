@@ -13,6 +13,8 @@ type Daily={date:string;en:string;kr:string};
 let cache:Daily|null=null,inflight:Promise<Daily|null>|null=null;
 function loadCache(){try{const j=JSON.parse(readFileSync(resolve('data/daily-summary.json'),'utf8'));if(j&&typeof j.date==='string'&&typeof j.en==='string'&&typeof j.kr==='string'&&j.en.trim()&&j.kr.trim())return j as Daily}catch{}return null}
 function saveCache(d:Daily){try{writeFileSync(resolve('data/daily-summary.json'),JSON.stringify(d))}catch{}}
+// Data-grounded opening brief for the Overview AI Agent (same text the client shows before its first fetch).
+function loadBrief():{en:string;kr:string}|null{try{const j=JSON.parse(readFileSync(resolve('public/data/overview-agent-brief.json'),'utf8'));if(j&&typeof j.en==='string'&&typeof j.kr==='string'&&j.en.trim()&&j.kr.trim())return{en:j.en,kr:j.kr}}catch{}return null}
 function parseDaily(raw:string){const text=raw.replace(/```(?:json)?/g,'');const s=text.indexOf('{'),e=text.lastIndexOf('}');if(s<0||e<=s)return null;try{const j=JSON.parse(text.slice(s,e+1));if(typeof j.en==='string'&&typeof j.kr==='string'&&j.en.trim()&&j.kr.trim())return{en:j.en.trim(),kr:j.kr.trim()}}catch{}return null}
 const TOPIC_EN:Record<string,string>={pricing:'billing and pricing',trust:'refunds and trust',support:'support response',reliability:'reliability',value:'value for money',onboarding:'onboarding',eligibility:'access limits',other:'the product experience'};
 const TOPIC_KO:Record<string,string>={pricing:'결제·요금',trust:'환불·신뢰',support:'고객 지원 응답',reliability:'안정성',value:'가성비',onboarding:'온보딩',eligibility:'이용 제한',other:'제품 경험'};
@@ -42,6 +44,7 @@ export async function GET(request:Request){try{
  const limit=consume(clientKey(request,actor.id)+':summary',isPublicDemo()?LIMITS.publicAi:LIMITS.ai);if(!limit.ok)return tooMany(limit.retryAfter);
  const today=new Date();const date=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
  const start=new Date(today.getFullYear(),0,0);const focus=FOCUS[Math.floor((today.getTime()-start.getTime())/86400000)%FOCUS.length];
+ const brief=loadBrief();if(brief)return Response.json({date,...brief,source:'brief'},{headers:{'Cache-Control':'private, no-store'}});
  const cached=cache??loadCache();cache=cached;
  if(cached&&cached.date===date&&shapeOk(cached.en)&&shapeOk(cached.kr))return Response.json({...cached,source:'cache'},{headers:{'Cache-Control':'private, no-store'}});
  if(inflight){const d=await inflight;return d&&d.date===date?Response.json({...d,source:'generated'},{headers:{'Cache-Control':'private, no-store'}}):respondError(new WorkspaceError('modelUnavailable',503))}

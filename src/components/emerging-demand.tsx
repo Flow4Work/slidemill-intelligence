@@ -18,8 +18,8 @@ function formatGrowth(growth: number) {
 export function EmergingDemand() {
  const { lang } = useApp();
  const ko = lang === 'ko';
- const earlier = ko ? '직전 30일' : 'Previous 30 days';
- const recent = ko ? '최근 30일' : 'Last 30 days';
+ const earlier = ko ? '직전 4주' : 'Previous 4 weeks';
+ const recent = ko ? '최근 4주' : 'Last 4 weeks';
 
  return (
   <section className={`${overview.card} ${styles.card}`} data-emerging-demand data-growth-summary>
@@ -32,8 +32,8 @@ export function EmergingDemand() {
      <time className={overview.period} dateTime={period.last[1].slice(0, 7)}>{period.last[1].slice(0, 7).replace('-', '.')}</time>
     </div>
     <div className={styles.legend}>
-     <span className={styles.earlier}>{ko ? earlier : 'Prior 30d'}</span>
-     <span className={styles.recent}>{ko ? recent : 'Last 30d'}</span>
+     <span className={styles.earlier}>{ko ? earlier : 'Prior 4w'}</span>
+     <span className={styles.recent}>{ko ? recent : 'Last 4w'}</span>
     </div>
    </header>
    <figure className={styles.chart} aria-labelledby="emerging-demand-heading" style={{ '--chart-columns': fields.length } as CSSProperties}>

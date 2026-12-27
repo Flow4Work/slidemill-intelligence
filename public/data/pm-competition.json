@@ -7,11 +7,11 @@
    "ko": "제품 벤치마크"
   },
   "demand": {
-   "en": "Slideshow Search Demand",
-   "ko": "슬라이드쇼 검색 수요"
+   "en": "Search Demand by Content Format",
+   "ko": "콘텐츠 형식별 검색 수요"
   }
  },
- "basis": "Every cell comes from an official page fetched on 2026-12-27 (see cells.<company>.sourceUrl). yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+ "basis": "Reselected 2026-12-27: direct competitors that combine AI TikTok slideshow / Instagram carousel creation with posting automation. Every cell comes from an official page fetched on 2026-12-27 (see cells.<company>.sourceUrl). yes = stated on the official page; partial = offered with a named limitation; text = price or free-trial wording quoted from the pricing page. Screened out: SlideStorm (TikTok only, no Instagram carousel), ClonBot (you post from your phone), PostNitro (carousel design + scheduling, no autopilot content campaigns), Renderfire (broader video kit), ReelMoney (expanding into AI cartoons/video), WaveGen and CineRads (video repurposing / ad creative).",
  "benchmark": {
   "columns": [
    {
@@ -34,157 +34,204 @@
   ],
   "rows": [
    {
+    "id": "ai",
+    "label": "AI generation",
+    "labelKo": "AI 콘텐츠 생성",
+    "cells": {
+     "slidemill": {
+      "v": "yes",
+      "note": "Writes the hook, slide copy and caption from your website or topic; a campaign writes a fresh slideshow at every posting time.",
+      "noteKo": "웹사이트나 주제로 훅·슬라이드 문구·캡션을 쓰고, 캠페인이 게시 시각마다 새 슬라이드쇼를 만든다.",
+      "sourceUrl": "https://slidemill.co"
+     },
+     "reelfarm": {
+      "v": "yes",
+      "note": "An AI agent or the app makes slideshows and carousels from a prompt, a copied TikTok/Instagram post or your app screens; edits are free by asking.",
+      "noteKo": "AI 에이전트나 앱에서 프롬프트, 복사한 틱톡·인스타 게시물, 앱 스크린샷으로 슬라이드쇼와 캐러셀을 만든다.",
+      "sourceUrl": "https://reel.farm"
+     },
+     "genviral": {
+      "v": "yes",
+      "note": "AI Carousel Generator builds multi-slide TikTok and Instagram carousels from prompts or app screenshots; AI Studio and the Vira AI agent on top.",
+      "noteKo": "AI 캐러셀 생성기가 프롬프트나 앱 스크린샷으로 틱톡·인스타 캐러셀을 만들고, AI 스튜디오와 Vira 에이전트가 더해진다.",
+      "sourceUrl": "https://www.genviral.io/pricing"
+     },
+     "postdom": {
+      "v": "yes",
+      "note": "Reads your website (logo, colours, products, tone) and writes slideshows, videos and image posts with a hook, caption and call to action.",
+      "noteKo": "웹사이트의 로고·색상·제품·톤을 읽고 훅·캡션·행동 유도를 담은 슬라이드쇼, 영상, 이미지 게시물을 쓴다.",
+      "sourceUrl": "https://postdom.com"
+     }
+    }
+   },
+   {
+    "id": "carousel",
+    "label": "Carousel creation",
+    "labelKo": "캐러셀 제작",
+    "cells": {
+     "slidemill": {
+      "v": "yes",
+      "note": "TikTok photo slideshows (profile or drafts) and Instagram 4:5 carousels of up to 10 slides.",
+      "noteKo": "틱톡 포토 슬라이드쇼(프로필 또는 임시저장)와 최대 10장의 인스타그램 4:5 캐러셀.",
+      "sourceUrl": "https://slidemill.co"
+     },
+     "reelfarm": {
+      "v": "yes",
+      "note": "TikTok slideshows and Instagram carousels in 4:5, 9:16, 1:1 and other sizes.",
+      "noteKo": "틱톡 슬라이드쇼와 인스타그램 캐러셀을 4:5, 9:16, 1:1 등 크기로 만든다.",
+      "sourceUrl": "https://reel.farm"
+     },
+     "genviral": {
+      "v": "yes",
+      "note": "AI Carousel Generator for TikTok and Instagram carousels; slideshow and video editor plus bulk content generation included.",
+      "noteKo": "틱톡·인스타 캐러셀용 AI 캐러셀 생성기. 슬라이드·영상 편집기와 대량 생성도 포함.",
+      "sourceUrl": "https://www.genviral.io/pricing"
+     },
+     "postdom": {
+      "v": "yes",
+      "note": "Slideshows (carousel maker) and single-image posts for TikTok, Instagram and seven more destinations.",
+      "noteKo": "슬라이드쇼(캐러셀 메이커)와 단일 이미지 게시물을 틱톡·인스타 등 9개 목적지용으로 만든다.",
+      "sourceUrl": "https://postdom.com/carousel-maker"
+     }
+    }
+   },
+   {
     "id": "autopost",
-    "label": "Auto-post schedule",
-    "labelKo": "예약 자동 게시",
+    "label": "Auto-posting",
+    "labelKo": "자동 게시",
     "cells": {
      "slidemill": {
       "v": "yes",
-      "note": "Campaigns post a fresh slideshow at the times you set, to TikTok and Instagram.",
-      "noteKo": "캠페인이 정해진 시각마다 새 슬라이드쇼를 틱톡·인스타그램에 게시한다.",
+      "note": "Campaigns publish a fresh slideshow at every time you set to TikTok and Instagram; posts can go to TikTok drafts instead.",
+      "noteKo": "캠페인이 정해진 시각마다 새 슬라이드쇼를 틱톡·인스타그램에 게시하고, 틱톡 임시저장으로 보낼 수도 있다.",
       "sourceUrl": "https://slidemill.co"
      },
      "reelfarm": {
       "v": "yes",
-      "note": "Set a posting schedule, like twice a day, and new posts are made and published for you.",
-      "noteKo": "하루 2회처럼 예약 시각을 정하면 새 게시물을 만들어 게시한다.",
-      "sourceUrl": "https://reel.farm/pricing"
+      "note": "Connect TikTok or Instagram, pick a format, and ReelFarm makes and posts new slideshows on its own; direct publish or draft.",
+      "noteKo": "틱톡·인스타그램을 연결하고 형식을 고르면 새 슬라이드쇼를 만들어 직접 게시하거나 임시저장으로 보낸다.",
+      "sourceUrl": "https://reel.farm"
      },
      "genviral": {
       "v": "yes",
-      "note": "Unlimited scheduling and posting on every plan; Vira autopilot from Professional up.",
-      "noteKo": "모든 플랜에 예약·게시 무제한, Vira 오토파일럿은 Professional부터.",
+      "note": "Auto-publish across 10 platforms with unlimited scheduling and posting; Vira autopilot includes 1 automation on Creator, up to 10 on Scale.",
+      "noteKo": "10개 플랫폼에 예약·게시 무제한 자동 발행. Vira 오토파일럿은 Creator 1개부터 Scale 10개까지.",
       "sourceUrl": "https://www.genviral.io/pricing"
      },
      "postdom": {
       "v": "partial",
-      "note": "Nothing publishes until you approve it, unless an account is set to post without asking in Rules.",
-      "noteKo": "원칙적으로 승인 후 게시, Rules에서 계정별 무승인 게시를 설정할 수 있다.",
+      "note": "Approval-first: nothing publishes until you approve each post. The pricing FAQ says an account can be set to post without asking in Rules, while the homepage calls full autopilot 'coming'.",
+      "noteKo": "승인 우선이라 게시물을 승인해야 발행된다. 요금 FAQ는 Rules에서 계정별 무승인 게시를 설정할 수 있다고 하고, 홈페이지는 완전 오토파일럿을 '준비 중'이라고 안내한다.",
       "sourceUrl": "https://postdom.com/pricing"
      }
     }
    },
    {
-    "id": "mcp",
-    "label": "MCP access",
-    "labelKo": "MCP 연동",
+    "id": "schedule",
+    "label": "Scheduling",
+    "labelKo": "예약 발행",
     "cells": {
      "slidemill": {
       "v": "yes",
-      "note": "MCP server lets Claude, ChatGPT, Cursor, Codex or Claude Code build slideshows; included in both plans.",
-      "noteKo": "Claude·ChatGPT·Cursor·Codex에서 슬라이드쇼를 만들 수 있는 MCP 서버 제공, 두 플랜 모두 포함.",
-      "sourceUrl": "https://slidemill.co/pricing"
-     },
-     "reelfarm": {
-      "v": "yes",
-      "note": "Paste your ReelFarm MCP link into Claude, ChatGPT, Claude Code, Cursor and other MCP agents.",
-      "noteKo": "ReelFarm MCP 링크를 Claude·ChatGPT·Cursor 등 MCP 에이전트에 연결.",
-      "sourceUrl": "https://reel.farm/pricing"
-     },
-     "genviral": {
-      "v": "yes",
-      "note": "Every plan includes the Genviral MCP for Claude, ChatGPT and Cursor.",
-      "noteKo": "모든 플랜에 Claude·ChatGPT·Cursor용 Genviral MCP 포함.",
-      "sourceUrl": "https://www.genviral.io/pricing"
-     },
-     "postdom": {
-      "v": "yes",
-      "note": "AI agents connect through MCP.",
-      "noteKo": "AI 에이전트가 MCP로 연결된다.",
-      "sourceUrl": "https://postdom.com"
-     }
-    }
-   },
-   {
-    "id": "library",
-    "label": "Viral slideshows",
-    "labelKo": "바이럴 슬라이드",
-    "cells": {
-     "slidemill": {
-      "v": "yes",
-      "note": "Starts from 347 real viral posts, each with its public numbers.",
-      "noteKo": "실제로 터진 슬라이드쇼 347개에서 출발하며, 각각 공개 수치가 붙어 있다.",
+      "note": "Set the hooks, topic and posting times once; the campaign posts at each time (60 automation posts on Core, 300 on Pro).",
+      "noteKo": "훅·주제·게시 시각을 한 번 정하면 캠페인이 매 시각 게시한다(Core 월 60개, Pro 월 300개).",
       "sourceUrl": "https://slidemill.co"
      },
      "reelfarm": {
       "v": "yes",
-      "note": "Collects carousels for you to copy: search any niche, sorted by views, and copy the top posts.",
-      "noteKo": "복사할 캐러셀을 모아 둔 라이브러리. 니치별 조회수 정렬로 상위 게시물을 복사한다.",
+      "note": "Set a posting schedule, such as twice a day, and new posts are made and published for you.",
+      "noteKo": "하루 두 번처럼 게시 일정을 정하면 새 게시물을 만들어 예약 게시한다.",
       "sourceUrl": "https://reel.farm"
      },
      "genviral": {
       "v": "yes",
-      "note": "Viral content library included in every plan.",
-      "noteKo": "모든 플랜에 바이럴 콘텐츠 라이브러리 포함.",
+      "note": "Unlimited scheduling and posting on every plan, with a content calendar and a TikTok scheduler.",
+      "noteKo": "모든 플랜에서 예약·게시가 무제한이며 콘텐츠 캘린더와 틱톡 스케줄러를 제공한다.",
       "sourceUrl": "https://www.genviral.io/pricing"
      },
      "postdom": {
-      "v": "no",
-      "note": "No slideshow library on its official pages; it says it learns from your edits and views.",
-      "noteKo": "공식 페이지에 슬라이드쇼 라이브러리가 없다. 편집과 조회수에서 학습한다고 안내한다.",
-      "sourceUrl": "https://postdom.com"
-     }
-    }
-   },
-   {
-    "id": "free",
-    "label": "Free, no card",
-    "labelKo": "무료로 시작",
-    "cells": {
-     "slidemill": {
-      "v": "partial",
-      "note": "Free maker writes 3 slideshows a day with no account or card but does not post; the 3-day trial needs a card.",
-      "noteKo": "무계정·무카드 무료 메이커는 하루 3개까지 만들지만 게시는 하지 않고, 3일 체험은 카드가 필요하다.",
-      "sourceUrl": "https://slidemill.co/pricing"
-     },
-     "reelfarm": {
-      "v": "no",
-      "note": "Is there a free trial? No. Plans start at $19 a month.",
-      "noteKo": "무료 체험 없음. $19/월부터.",
-      "sourceUrl": "https://reel.farm/pricing"
-     },
-     "genviral": {
       "v": "yes",
-      "note": "Get started for free; free to sign up, no credit card required.",
-      "noteKo": "무료로 가입해 시작, 카드가 필요 없다.",
-      "sourceUrl": "https://www.genviral.io/pricing"
-     },
-     "postdom": {
-      "v": "no",
-      "note": "No free trial or free plan; you add a card when you sign up.",
-      "noteKo": "무료 체험·무료 플랜 없음. 가입 시 카드를 등록한다.",
+      "note": "Approved posts are queued and Postdom picks the time inside your rules; 20 publishes a month on Solo up to 1,500 on Scale.",
+      "noteKo": "승인된 게시물을 대기열에 넣으면 규칙 안에서 게시 시각을 정한다. Solo 월 20건부터 Scale 월 1,500건까지.",
       "sourceUrl": "https://postdom.com/pricing"
      }
     }
    },
    {
-    "id": "platforms",
-    "label": "3+ platforms",
-    "labelKo": "3개 이상 플랫폼",
+    "id": "price",
+    "label": "Entry price / mo",
+    "labelKo": "시작 가격(월)",
     "cells": {
      "slidemill": {
-      "v": "no",
-      "note": "Posts to TikTok and Instagram only.",
-      "noteKo": "틱톡·인스타그램에만 게시.",
-      "sourceUrl": "https://slidemill.co"
+      "v": "text",
+      "text": "€29.99",
+      "note": "Core €29.99/mo (60 automation posts), Pro €69.99/mo (300); yearly €299.90/€699.90 (two months free). Prices exclude tax where it applies.",
+      "noteKo": "Core 월 €29.99(자동 게시 60개), Pro 월 €69.99(300개). 연간 €299.90/€699.90(2개월 무료). 세금 별도.",
+      "sourceUrl": "https://slidemill.co/pricing",
+      "textKo": "€29.99"
      },
      "reelfarm": {
-      "v": "no",
-      "note": "TikTok slideshows and Instagram carousels only.",
-      "noteKo": "틱톡 슬라이드쇼·인스타그램 캐러셀 전용.",
-      "sourceUrl": "https://reel.farm"
+      "v": "text",
+      "text": "$19",
+      "note": "Starter $19/mo for 25 slideshows, Growth $49 (100), Scale $95 (250), Enterprise $195 (750) and $349 (1,500).",
+      "noteKo": "Starter 월 $19(슬라이드쇼 25개), Growth $49(100개), Scale $95(250개), Enterprise $195(750개)·$349(1,500개).",
+      "sourceUrl": "https://reel.farm/pricing",
+      "textKo": "$19"
      },
      "genviral": {
-      "v": "yes",
-      "note": "Ten schedulers: TikTok, Instagram, YouTube, Facebook, LinkedIn, Pinterest, X, Bluesky, Mastodon, Telegram.",
-      "noteKo": "틱톡·인스타그램·유튜브 등 10개 플랫폼 예약 게시.",
-      "sourceUrl": "https://www.genviral.io/pricing"
+      "v": "text",
+      "text": "$29",
+      "note": "Creator $29/mo (200 credits, 5 social accounts), Professional $49, Business $99, Scale $199; annual billing is 10 months.",
+      "noteKo": "Creator 월 $29(크레딧 200, 소셜 계정 5개), Professional $49, Business $99, Scale $199. 연간 결제는 10개월분.",
+      "sourceUrl": "https://www.genviral.io/pricing",
+      "textKo": "$29"
      },
      "postdom": {
-      "v": "yes",
-      "note": "Nine destinations: TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Facebook Reels, X, Threads, Snapchat Stories, Bluesky.",
-      "noteKo": "틱톡·인스타 릴스·유튜브 쇼츠 등 9개 목적지에 게시.",
-      "sourceUrl": "https://postdom.com"
+      "v": "text",
+      "text": "$9.99",
+      "note": "Solo $9.99/mo (100 credits, about 10 posts), Starter $39, Growth $99, Scale $229, Pro $399.",
+      "noteKo": "Solo 월 $9.99(크레딧 100, 게시물 약 10개), Starter $39, Growth $99, Scale $229, Pro $399.",
+      "sourceUrl": "https://postdom.com/pricing",
+      "textKo": "$9.99"
+     }
+    }
+   },
+   {
+    "id": "trial",
+    "label": "Free trial",
+    "labelKo": "무료 체험",
+    "cells": {
+     "slidemill": {
+      "v": "text",
+      "text": "3 days",
+      "note": "3-day free trial on Core and Pro; the card is charged when the trial ends unless cancelled. Free maker without an account: up to 3 slideshows a day, no posting.",
+      "noteKo": "Core·Pro 모두 3일 무료 체험. 취소하지 않으면 체험 종료 시 카드가 결제된다. 계정 없는 무료 메이커는 하루 3개까지 만들 수 있고 게시는 하지 않는다.",
+      "sourceUrl": "https://slidemill.co/pricing",
+      "textKo": "3일"
+     },
+     "reelfarm": {
+      "v": "text",
+      "text": "No",
+      "note": "FAQ: 'Is there a free trial? No.' Paid plans only.",
+      "noteKo": "FAQ: '무료 체험이 있나요? 없습니다.' 유료 플랜만 있다.",
+      "sourceUrl": "https://reel.farm/pricing",
+      "textKo": "없음"
+     },
+     "genviral": {
+      "v": "text",
+      "text": "Free signup",
+      "note": "Free to sign up, no credit card. Setup makes your first slideshows free; posting needs a paid plan.",
+      "noteKo": "카드 없이 무료 가입. 설정 과정에서 첫 슬라이드쇼를 무료로 만들지만 게시에는 유료 플랜이 필요하다.",
+      "sourceUrl": "https://www.genviral.io/",
+      "textKo": "무료 가입"
+     },
+     "postdom": {
+      "v": "text",
+      "text": "No",
+      "note": "No free trial on the pricing page; you add a card when you sign up. Terms: no free plan for new workspaces.",
+      "noteKo": "요금 페이지에 무료 체험이 없고 가입 시 카드를 등록한다. 약관상 신규 워크스페이스용 무료 플랜도 없다.",
+      "sourceUrl": "https://postdom.com/pricing",
+      "textKo": "없음"
      }
     }
    }

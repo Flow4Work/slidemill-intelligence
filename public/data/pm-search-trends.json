@@ -1,52 +1,18 @@
 {
- "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-27%202026-12-25&q=slideshow%20maker,ai%20slideshow%20maker,tiktok%20slideshow,instagram%20carousel,ai%20reels&hl=en-US",
+ "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-28%202026-12-26&q=ai%20reels,photo%20slideshow,slideshow%20maker,ugc%20ads&hl=en-US",
  "geo": "Worldwide",
  "collectedAt": "2026-12-27",
- "metric": "Google Trends search interest index (peak of the five-query comparison = 100), 30-day average",
- "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교 최고치=100), 30일 평균",
+ "metric": "Google Trends search interest index (peak of the four-query comparison = 100), 30-day average",
+ "metricKo": "구글 트렌드 검색 관심도 지수(4개 키워드 비교 최고치=100), 30일 평균",
  "periods": {
-  "prior": {
-   "start": "2026-10-27",
-   "end": "2026-11-25"
-  },
-  "recent": {
-   "start": "2026-11-26",
-   "end": "2026-12-25"
-  }
+  "prior": {"start": "2026-10-28", "end": "2026-11-26"},
+  "recent": {"start": "2026-11-27", "end": "2026-12-26"}
  },
  "rows": [
-  {
-   "query": "ai reels",
-   "en": "AI reels",
-   "ko": "AI 릴스",
-   "prior": 75.6,
-   "recent": 79.1,
-   "change": 3.5
-  },
-  {
-   "query": "instagram carousel",
-   "en": "Instagram carousel",
-   "ko": "인스타그램 캐러셀",
-   "prior": 58.7,
-   "recent": 52.3,
-   "change": -6.4
-  },
-  {
-   "query": "tiktok slideshow",
-   "en": "TikTok slideshow",
-   "ko": "틱톡 슬라이드쇼",
-   "prior": 23.9,
-   "recent": 23.3,
-   "change": -0.6
-  },
-  {
-   "query": "slideshow maker",
-   "en": "Slideshow maker",
-   "ko": "슬라이드쇼 메이커",
-   "prior": 10.6,
-   "recent": 9.8,
-   "change": -0.8
-  }
+  {"query": "ai reels", "en": "AI reels", "ko": "AI 릴스", "prior": 74.5, "recent": 79.5, "change": 6.7},
+  {"query": "photo slideshow", "en": "Photo slideshow", "ko": "포토 슬라이드쇼", "prior": 25, "recent": 24.4, "change": -2.1},
+  {"query": "slideshow maker", "en": "Slideshow maker", "ko": "슬라이드쇼 메이커", "prior": 10.3, "recent": 9.8, "change": -5.5},
+  {"query": "ugc ads", "en": "UGC ads", "ko": "UGC 광고", "prior": 9.1, "recent": 9.1, "change": 0}
  ],
- "note": "Google Trends 60-day daily series (2026-10-27 to 2026-12-25), 30-day average of the prior vs the last 30 days. The comparison also tested 'ai slideshow maker' (prior 0.0, last 0.9); it is left out because 30 of its prior-period days read zero, so its change is an artefact. All four shown terms have daily data on every day of both periods."
+ "note": "Google Trends 60-day daily series (2026-10-28 to 2026-12-26), 30-day average of the prior vs the last 30 days. Kept separate from the Social Content Automation Trends card: these four content-format terms share no keyword with the automation terms there, and this shared index shows relative demand size across formats. Low-volume terms occasionally read 0 on quiet days (slideshow maker 5 days, ugc ads 6 days across both periods); the values shown are 30-day averages."
 }

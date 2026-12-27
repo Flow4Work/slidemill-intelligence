@@ -5,31 +5,35 @@ import { useId, useState, type CSSProperties } from 'react';
 import competition from '../../public/data/pm-competition.json';
 import searchTrends from '../../public/data/pm-search-trends.json';
 
-type BenchmarkStatus = 'yes' | 'partial' | 'no';
+type MarkStatus = 'yes' | 'partial' | 'no';
+type BenchmarkStatus = MarkStatus | 'text';
 type Trends = { sourceUrl: string; periods: { prior: { start: string; end: string }; recent: { start: string; end: string } }; rows: { query: string; en: string; ko: string; prior: number; recent: number; change: number }[] };
-type Benchmark = { columns: { id: string; name: string; own?: boolean; short?: boolean }[]; rows: { id: string; label: string; labelKo: string; statuses: BenchmarkStatus[] }[] };
+type BenchmarkCell = { status: BenchmarkStatus; text?: string; textKo?: string; note?: string; noteKo?: string };
+type Benchmark = { columns: { id: string; name: string; own?: boolean; short?: boolean }[]; rows: { id: string; label: string; labelKo: string; cells: BenchmarkCell[] }[] };
 import styles from './home-product-benchmark.module.css';
 import shared from './home-profit-style.module.css';
 
 // Same mapping as the 6127 lib: a cell is yes / partial when the evidence says so, anything else reads as "no".
+// text cells carry a quoted price or free-trial wording in place of the mark.
 const benchmarkData: Benchmark = {
   columns: competition.benchmark.columns,
   rows: competition.benchmark.rows.map(({ id, label, labelKo, cells }) => {
-    const rowCells: Record<string, { v: string }> = cells;
-    return { id, label, labelKo, statuses: competition.benchmark.columns.map((column): BenchmarkStatus => {
-      const value = rowCells[column.id]?.v;
-      return value === 'yes' || value === 'partial' ? value : 'no';
+    const rowCells: Record<string, { v: string; text?: string; textKo?: string; note?: string; noteKo?: string }> = cells;
+    return { id, label, labelKo, cells: competition.benchmark.columns.map((column): BenchmarkCell => {
+      const cell = rowCells[column.id];
+      const value = cell?.v;
+      const status: BenchmarkStatus = value === 'yes' || value === 'partial' || value === 'text' ? value : 'no';
+      return { status, text: cell?.text, textKo: cell?.textKo, note: cell?.note, noteKo: cell?.noteKo };
     }) };
   }),
 };
-
 const indexFormat = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
 const changeFormat = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1, signDisplay: 'exceptZero' });
 
 function periodRange({ start, end }: { start: string; end: string }) {
   return `${start.slice(5).replace('-', '/')}–${end.slice(5).replace('-', '/')}`;
 }
-const marks: Record<BenchmarkStatus, { symbol: string; en: string; ko: string }> = {
+const marks: Record<MarkStatus, { symbol: string; en: string; ko: string }> = {
   yes: { symbol: '✓', en: 'Supported', ko: '지원' },
   partial: { symbol: '◐', en: 'Partial', ko: '일부 지원' },
   no: { symbol: '–', en: 'Unavailable', ko: '미지원' },
@@ -108,11 +112,19 @@ function BenchmarkMatrix({ ko, data, titleId }: { ko: boolean; data: Benchmark; 
             <tr key={row.id}>
               <th scope="row" className={styles.feature}>{ko ? row.labelKo : row.label}</th>
               {data.columns.map((column, index) => {
-                const status = row.statuses[index];
-                const mark = marks[status];
+                const cell = row.cells[index];
+                const note = cell.note ? (ko ? cell.noteKo || cell.note : cell.note) : undefined;
+                if (cell.status === 'text') {
+                  return (
+                    <td key={column.id} data-own={column.own || undefined} title={note}>
+                      <span className={styles.mark} data-status="text">{ko ? cell.textKo || cell.text : cell.text}</span>
+                    </td>
+                  );
+                }
+                const mark = marks[cell.status];
                 return (
-                  <td key={column.id} data-own={column.own || undefined}>
-                    <span className={styles.mark} data-status={status} aria-hidden="true">{mark.symbol}</span>
+                  <td key={column.id} data-own={column.own || undefined} title={note}>
+                    <span className={styles.mark} data-status={cell.status} aria-hidden="true">{mark.symbol}</span>
                     <span className="sr-only">{ko ? mark.ko : mark.en}</span>
                   </td>
                 );

@@ -7,56 +7,32 @@
  "unit": "monthly searches",
  "unitKo": "월평균 검색량",
  "title": {
-  "en": "Top Slideshow Searches",
-  "ko": "인기 슬라이드쇼 검색어"
+  "en": "High-Intent Search Keywords",
+  "ko": "구매 의도 높은 검색어"
  },
- "note": "U.S. slideshow-maker searches (avg. per month).",
+ "note": "U.S. monthly searches (Google Ads, 2026-12-27). 'tiktok content automation' has no data.",
  "rows": [
   {
-   "keyword": "slideshow maker",
-   "keywordKo": "슬라이드쇼 메이커",
-   "volume": 14800,
-   "display": "14,800"
+   "keyword": "schedule instagram posts",
+   "keywordKo": "인스타그램 예약 게시",
+   "volume": 6600,
+   "display": "6,600"
   },
   {
-   "keyword": "instagram carousel",
-   "keywordKo": "인스타그램 캐러셀",
-   "volume": 9900,
-   "display": "9,900"
-  },
-  {
-   "keyword": "ai slideshow generator",
-   "keywordKo": "AI 슬라이드쇼 생성기",
-   "volume": 5400,
-   "display": "5,400"
-  },
-  {
-   "keyword": "ai slideshow maker",
-   "keywordKo": "AI 슬라이드쇼 메이커",
-   "volume": 3600,
-   "display": "3,600"
-  },
-  {
-   "keyword": "slideshow app",
-   "keywordKo": "슬라이드쇼 앱",
-   "volume": 2900,
-   "display": "2,900"
-  },
-  {
-   "keyword": "free slideshow maker",
-   "keywordKo": "무료 슬라이드쇼 메이커",
-   "volume": 2400,
-   "display": "2,400"
-  },
-  {
-   "keyword": "tiktok slideshow",
-   "keywordKo": "틱톡 슬라이드쇼",
+   "keyword": "tiktok scheduler",
+   "keywordKo": "틱톡 예약 게시 도구",
    "volume": 1000,
    "display": "1,000"
   },
   {
-   "keyword": "tiktok carousel",
-   "keywordKo": "틱톡 캐러셀",
+   "keyword": "schedule tiktok posts",
+   "keywordKo": "틱톡 게시물 예약",
+   "volume": 480,
+   "display": "480"
+  },
+  {
+   "keyword": "instagram carousel maker",
+   "keywordKo": "인스타그램 캐러셀 메이커",
    "volume": 390,
    "display": "390"
   },
@@ -71,30 +47,61 @@
    "keywordKo": "틱톡 슬라이드쇼 메이커",
    "volume": 50,
    "display": "50"
+  },
+  {
+   "keyword": "tiktok auto post",
+   "keywordKo": "틱톡 자동 게시",
+   "volume": 50,
+   "display": "50"
   }
  ],
  "excluded": [
   {
-   "keyword": "slideshow creator",
-   "volume": 14800,
-   "reason": "WordStream returns the same 14,800 volume for the exact synonym 'slideshow maker'; listed once."
+   "keyword": "tiktok content automation",
+   "volume": null,
+   "reason": "WordStream returned 'No Results' for this exact phrase on 2026-12-27; tiktok scheduler, schedule tiktok posts and tiktok auto post are the closest measured automation terms."
   },
   {
-   "keyword": "canva slideshow maker",
-   "volume": 14800,
-   "reason": "Brand term (Canva)."
+   "keyword": "tiktok automation",
+   "volume": 720,
+   "reason": "Mixed with bot/follower automation queries (tiktok automation bot, auto follow bot) in WordStream's related list, so it is a weaker proxy for content publishing intent."
   },
   {
-   "keyword": "how to make a slideshow on tiktok",
+   "keyword": "instagram auto post",
+   "volume": 390,
+   "reason": "Synonym cluster; schedule instagram posts (6,600) is the larger measured term for the same intent."
+  },
+  {
+   "keyword": "tiktok slideshow",
+   "volume": 1000,
+   "reason": "Broad category term dominated by how-to questions (how to make a slideshow on tiktok, 5,400); not a purchase-intent search."
+  },
+  {
+   "keyword": "instagram carousel",
+   "volume": 9900,
+   "reason": "Broad category term; the maker-intent variant 'instagram carousel maker' (390) is listed instead."
+  },
+  {
+   "keyword": "ai slideshow generator",
    "volume": 5400,
-   "reason": "Informational how-to question; the card lists product and category searches."
+   "reason": "Generic slideshow market, not TikTok/Instagram creation or posting automation."
   },
   {
-   "keyword": "create video from photos",
-   "volume": 4400,
-   "reason": "Generic slideshow-of-photos video term, not the TikTok/Instagram slideshow category."
+   "keyword": "ai slideshow maker",
+   "volume": 3600,
+   "reason": "Generic slideshow market, not TikTok/Instagram creation or posting automation."
+  },
+  {
+   "keyword": "slideshow maker",
+   "volume": 14800,
+   "reason": "Generic slideshow market, not TikTok/Instagram creation or posting automation."
+  },
+  {
+   "keyword": "social media automation",
+   "volume": 720,
+   "reason": "Cross-platform category term; not specific to TikTok/Instagram slideshow creation or posting."
   }
  ],
- "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-27 (seeds: slideshow maker, ai slideshow maker, tiktok slideshow, tiktok slideshow maker, instagram carousel, ai carousel generator, carousel generator, tiktok carousel, ai reels, faceless video, ugc ads, ai video generator, instagram reels, auto post tiktok). Category terms only; no brand names.",
+ "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-27 (seeds: tiktok slideshow maker, instagram carousel maker, ai carousel generator, tiktok content automation, tiktok auto post, tiktok scheduler, schedule tiktok posts, instagram auto post, tiktok slideshow generator, ai carousel maker, tiktok automation, social media automation, ai slideshow generator, tiktok slideshow, instagram carousel, carousel generator). Rows are TikTok/Instagram slideshow-carousel creation and publishing-automation terms only; no brand names.",
  "show": 7
 }
