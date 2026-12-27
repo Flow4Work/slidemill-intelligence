@@ -3,6 +3,7 @@
   "period": "2026-11",
   "provider": "Vaneform",
   "kind": "external estimate",
+  "screening": "Reselected 2026-12-27: competitors below 13K monthly visits were dropped (Genviral 12.6K, SlideStorm 8.5K, Renderfire 5.3K, SlideReels 1.9K, Postdom 1.8K) and replaced with five direct AI slideshow/carousel rivals above 13K from the same Vaneform 2026-11 estimates: aiCarousels, CarouselMaker.co, Ocoya, WaveGen and Contentdrips. Larger platforms (Blotato 307K, Postiz 520K, Canva, Buffer) were left out.",
   "rows": [
     {
       "name": "Slidemill",
@@ -17,16 +18,40 @@
       "note": ""
     },
     {
-      "name": "ReelMoney",
-      "domain": "reel.money",
-      "visits": 46180,
-      "mom": -21.81,
-      "search": 56.3,
-      "direct": 36.8,
-      "source": "https://vaneform.com/e/reel-money",
+      "name": "aiCarousels",
+      "domain": "aicarousels.com",
+      "visits": 184879,
+      "mom": -19.03,
+      "search": 51.7,
+      "direct": 35.3,
+      "source": "https://vaneform.com/e/aicarousels-com",
       "period": "2026-11",
       "group": "competitor",
-      "note": "TikTok slideshow and carousel generator for product marketing with a free-forever plan (two videos or carousels every 14 days, no card); Growth $29/mo, Professional $49; publishes to TikTok, YouTube and LinkedIn with scheduled automations. Vaneform keyword samples are led by 'reel money watermark remover' (1,310 est. visits)."
+      "note": "AI carousel maker for LinkedIn, Instagram, TikTok, Threads, X and YouTube Shorts: an AI ghostwriter writes and designs every slide from an idea, link, PDF or YouTube video. Pro $10/mo (60 AI carousels a month, 304 layouts); publishing is built for LinkedIn, other networks by download."
+    },
+    {
+      "name": "CarouselMaker",
+      "domain": "carouselmaker.co",
+      "visits": 112749,
+      "mom": -23.31,
+      "search": 58.6,
+      "direct": 23.4,
+      "source": "https://vaneform.com/e/carouselmaker-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Free AI carousel generator that turns a topic, text or blog URL into carousels sized for LinkedIn, Instagram, TikTok, Facebook and X; Pro $9/mo ($7.50 yearly) unlocks unlimited carousels and downloads. Vaneform keyword traffic is led by 'carousel maker' (6.13K est. visits)."
+    },
+    {
+      "name": "Ocoya",
+      "domain": "ocoya.com",
+      "visits": 95898,
+      "mom": -23.45,
+      "search": 27.8,
+      "direct": 30.9,
+      "source": "https://vaneform.com/e/ocoya-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI marketing copilot that writes, designs, schedules and replies across social, SEO and email; publishes to Instagram, TikTok, Facebook, X, LinkedIn, YouTube Shorts and more. Starter $29/mo (5 channels, 300 credits) with a 7-day trial that needs a card."
     },
     {
       "name": "PostNitro",
@@ -41,6 +66,42 @@
       "note": "AI carousel generator: on-brand carousels from prompts or templates with direct publishing to LinkedIn, TikTok and Instagram and an API with n8n support (Trustpilot review, Feb 2026). Trustpilot 4.2 from 7 reviews and Product Hunt 4.9 from 17 reviews."
     },
     {
+      "name": "WaveGen",
+      "domain": "wavegen.ai",
+      "visits": 46799,
+      "mom": -23.59,
+      "search": 33.9,
+      "direct": 40.1,
+      "source": "https://vaneform.com/e/wavegen-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Turns a website, blog, newsletter or YouTube link into carousels, image posts and short videos, then schedules and publishes to 6 channels; Starter $49/mo (30 generated posts, 5 accounts), Growth $99, Pro $199, 7-day free trial. Vaneform keyword traffic is led by 'instagram font generator' (2.68K est. visits)."
+    },
+    {
+      "name": "ReelMoney",
+      "domain": "reel.money",
+      "visits": 46180,
+      "mom": -21.81,
+      "search": 56.3,
+      "direct": 36.8,
+      "source": "https://vaneform.com/e/reel-money",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "TikTok slideshow and carousel generator for product marketing with a free-forever plan (two videos or carousels every 14 days, no card); Growth $29/mo, Professional $49; publishes to TikTok, YouTube and LinkedIn with scheduled automations. Vaneform keyword samples are led by 'reel money watermark remover' (1,310 est. visits)."
+    },
+    {
+      "name": "Contentdrips",
+      "domain": "contentdrips.com",
+      "visits": 33687,
+      "mom": -34.96,
+      "search": 59.2,
+      "direct": 33.1,
+      "source": "https://vaneform.com/e/contentdrips-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI carousel and social post maker with a scheduler for LinkedIn, Instagram and TikTok: turns blogs, YouTube or TikTok videos, tweets and CSVs into branded carousels and graphics; Starter $19/mo (1,500 AI credits, 7-day free trial); API and MCP on Pro and up."
+    },
+    {
       "name": "ReelFarm",
       "domain": "reel.farm",
       "visits": 15080,
@@ -51,66 +112,6 @@
       "period": "2026-11",
       "group": "competitor",
       "note": "AI-agentic TikTok slideshow and Instagram carousel tool with MCP access from Claude, ChatGPT and other agents; makes and posts new slideshows on a schedule from $19/month (Starter, 25 slideshows); no free trial."
-    },
-    {
-      "name": "Genviral",
-      "domain": "genviral.io",
-      "visits": 12560,
-      "mom": -17.01,
-      "search": 21.8,
-      "direct": 50.2,
-      "source": "https://vaneform.com/e/genviral-io",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "AI carousel generator plus scheduling and publishing to 10 platforms; free to sign up (first slideshows free), Creator $29/mo with 1 Vira automation, autopilot up to 10 on Scale."
-    },
-    {
-      "name": "SlideStorm",
-      "domain": "slidestorm.ai",
-      "visits": 8480,
-      "mom": 8.02,
-      "search": 8.3,
-      "direct": 82.9,
-      "source": "https://vaneform.com/e/slidestorm-ai",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "TikTok slideshow generator and TikTok scheduler: connects 5 to 100 TikTok accounts, $19-$99/mo; TikTok-only, no Instagram carousel."
-    },
-    {
-      "name": "Renderfire",
-      "domain": "renderfire.com",
-      "visits": 5330,
-      "mom": -71.6,
-      "search": 32.6,
-      "direct": 39.6,
-      "source": "https://vaneform.com/e/renderfire-com",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "AI slideshow and short-video generator whose automations schedule slideshows or AI videos from the Growth plan up; renderfire.com/pricing returned 403 to our fetch."
-    },
-    {
-      "name": "SlideReels",
-      "domain": "slidereels.com",
-      "visits": 1920,
-      "mom": -24.2,
-      "search": 29.8,
-      "direct": 39.9,
-      "source": "https://vaneform.com/e/slidereels-com",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "Simple TikTok slideshow maker that sends posts to a TikTok account; no scheduling mentioned on its site."
-    },
-    {
-      "name": "Postdom",
-      "domain": "postdom.com",
-      "visits": 1770,
-      "mom": null,
-      "search": 30.9,
-      "direct": 34.5,
-      "source": "https://vaneform.com/e/postdom-com",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "AI slideshow maker that publishes to 9 destinations; approval-first, with a Rules option to post without asking; Solo $9.99/mo (100 credits, about 10 posts), Starter $39, Growth $99."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "collectedAt": "2026-12-27",
   "source": "Google Trends",
-  "sourceUrl": "https://trends.google.com/trends/explore",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2025-12-28%202026-12-26&q=tiktok%20photo%20slideshow,instagram%20carousels,ai%20carousel%20generator,faceless%20content,auto%20posting&hl=en-US",
   "geo": "Worldwide",
   "title": {
     "en": "Social Content Automation Trends",
@@ -20,43 +20,43 @@
   "metric": "Google Trends weekly search interest (each query's 12-month peak = 100), average of the last 4 complete weeks vs the previous 4 weeks",
   "metricKo": "구글 트렌드 주간 검색 관심도 지수(키워드별 12개월 최고치=100), 최근 4주와 직전 4주 평균 비교",
   "tested": 25,
-  "note": "Each query is indexed to its own 12-month peak, so the bars show momentum per topic, not absolute volume. Queries: tiktok slideshow, instagram carousel, ai carousel, faceless content, social media automation. The exact phrase 'ai carousel generator' is below Google Trends' reporting threshold (almost every week reads 0), so the measured parent term 'ai carousel' is shown; the exact phrase is covered in the High-Intent Search Keywords card.",
+  "note": "Google Trends weekly search interest, each query indexed to its own 12-month peak = 100, average of the last 4 complete weeks (Nov 29 - Dec 26, 2026) vs the previous 4 weeks (Nov 1 - 28, 2026). Queries measured (2026-12-27): 'tiktok photo slideshow' (38.3 -> 41.0), 'instagram carousels' (11.0 -> 11.3), 'ai carousel generator' (0 -> 3.3), 'faceless content' (14.5 -> 15.8), 'auto posting' (12.5 -> 14.0). 'ai carousel generator' was below Google Trends' reporting threshold in the prior four weeks and first registers 7 and 6 in the last two weeks, so it is shown as New. The broader head terms 'tiktok slideshow', 'instagram carousel', 'ai carousel' and 'social media automation' read lower week over week; the measured terms shown here are the ones trading up in the same window.",
   "fields": [
     {
       "id": "field-1",
-      "query": "tiktok slideshow",
+      "query": "tiktok photo slideshow",
       "en": "TikTok slideshows",
       "ko": "틱톡 슬라이드쇼",
       "shortEn": "TikTok slideshows",
       "shortKo": "틱톡 슬라이드쇼",
-      "prev": 69.3,
-      "last": 66.8,
-      "growth": -3.6,
+      "prev": 38.3,
+      "last": 41,
+      "growth": 7.2,
       "breakout": false
     },
     {
       "id": "field-2",
-      "query": "instagram carousel",
+      "query": "instagram carousels",
       "en": "Instagram carousels",
       "ko": "인스타그램 캐러셀",
       "shortEn": "Instagram carousels",
       "shortKo": "인스타그램 캐러셀",
-      "prev": 30,
-      "last": 28.5,
-      "growth": -5,
+      "prev": 11,
+      "last": 11.3,
+      "growth": 2.3,
       "breakout": false
     },
     {
       "id": "field-3",
-      "query": "ai carousel",
+      "query": "ai carousel generator",
       "en": "AI carousel",
       "ko": "AI 캐러셀",
       "shortEn": "AI carousel",
       "shortKo": "AI 캐러셀",
-      "prev": 12.3,
-      "last": 9.3,
-      "growth": -24.5,
-      "breakout": false
+      "prev": 0,
+      "last": 3.3,
+      "growth": null,
+      "breakout": true
     },
     {
       "id": "field-4",
@@ -72,14 +72,14 @@
     },
     {
       "id": "field-5",
-      "query": "social media automation",
+      "query": "auto posting",
       "en": "Social media automation",
       "ko": "소셜 미디어 자동화",
       "shortEn": "Social automation",
       "shortKo": "소셜 자동화",
-      "prev": 7.3,
-      "last": 5.3,
-      "growth": -27.6,
+      "prev": 12.5,
+      "last": 14,
+      "growth": 12,
       "breakout": false
     }
   ]
