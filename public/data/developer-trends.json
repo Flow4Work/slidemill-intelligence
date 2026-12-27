@@ -1,0 +1,85 @@
+{
+  "collectedAt": "2026-12-26",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging Social Slideshow Demand",
+    "ko": "떠오르는 소셜 슬라이드 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 최근 60일 최고치=100), 30일 평균",
+  "tested": 180,
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "capcut template",
+      "en": "CapCut templates",
+      "ko": "CapCut 템플릿",
+      "shortEn": "CapCut templates",
+      "shortKo": "CapCut 템플릿",
+      "prev": 46.4,
+      "last": 56.2,
+      "growth": 21.1,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "reels template",
+      "en": "Reels templates",
+      "ko": "릴스 템플릿",
+      "shortEn": "Reels templates",
+      "shortKo": "릴스 템플릿",
+      "prev": 58.4,
+      "last": 66.9,
+      "growth": 14.6,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai reels",
+      "en": "AI reels",
+      "ko": "AI 릴스",
+      "shortEn": "AI reels",
+      "shortKo": "AI 릴스",
+      "prev": 77.2,
+      "last": 81.7,
+      "growth": 5.8,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ugc ads",
+      "en": "UGC ads",
+      "ko": "UGC 광고",
+      "shortEn": "UGC ads",
+      "shortKo": "UGC 광고",
+      "prev": 60,
+      "last": 63.1,
+      "growth": 5.2,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "instagram post",
+      "en": "Instagram posts",
+      "ko": "인스타그램 게시물",
+      "shortEn": "Instagram posts",
+      "shortKo": "인스타그램 게시물",
+      "prev": 79.5,
+      "last": 82.4,
+      "growth": 3.6,
+      "breakout": false
+    }
+  ]
+}

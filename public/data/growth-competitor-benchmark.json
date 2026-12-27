@@ -1,0 +1,115 @@
+{
+  "period": "2026-12",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Slidemill",
+      "domain": "slidemill.co",
+      "visits": 0,
+      "mom": 0,
+      "search": null,
+      "direct": null,
+      "source": "",
+      "period": "2026-12",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "ReelFarm",
+      "domain": "reel.farm",
+      "visits": 15080,
+      "mom": -21.93,
+      "search": 27.9,
+      "direct": 58.1,
+      "source": "https://vaneform.com/e/reel-farm",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI-agentic TikTok slideshow and Instagram carousel tool with MCP access from Claude, ChatGPT and other agents; posts on autopilot and is the cheapest of the auto-posting tools in Slidemill's own comparison (from $19/month)."
+    },
+    {
+      "name": "Genviral",
+      "domain": "genviral.io",
+      "visits": 12560,
+      "mom": -17.01,
+      "search": 21.8,
+      "direct": 50.2,
+      "source": "https://vaneform.com/e/genviral-io",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Mobile-app growth marketing platform: AI carousel generator plus scheduling to 10 platforms (TikTok, Instagram, YouTube, Facebook, LinkedIn, Pinterest, X, Bluesky, Mastodon, Telegram); free to sign up, autopilot from Professional up."
+    },
+    {
+      "name": "SlideStorm",
+      "domain": "slidestorm.ai",
+      "visits": 8480,
+      "mom": 8.02,
+      "search": 8.3,
+      "direct": 82.9,
+      "source": "https://vaneform.com/e/slidestorm-ai",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "TikTok slideshow generator that connects TikTok accounts and describes itself as a TikTok scheduler; also sells one-time credit packs. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page read 20 Dec 2026."
+    },
+    {
+      "name": "ReelMoney",
+      "domain": "reel.money",
+      "visits": 46180,
+      "mom": -21.81,
+      "search": 56.3,
+      "direct": 36.8,
+      "source": "https://vaneform.com/e/reel-money",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "TikTok slideshow generator for product marketing with a free-forever plan; has widened into AI video utilities (watermark removers, text to speech) and Vaneform's keyword samples for it are led by 'reel money watermark remover' (1,310 est. visits)."
+    },
+    {
+      "name": "SlideReels",
+      "domain": "slidereels.com",
+      "visits": 1920,
+      "mom": -24.2,
+      "search": 29.8,
+      "direct": 39.9,
+      "source": "https://vaneform.com/e/slidereels-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Simple TikTok slideshow maker that sends posts to a TikTok account; no scheduling mentioned on its site. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page."
+    },
+    {
+      "name": "WaveGen",
+      "domain": "wavegen.ai",
+      "visits": 46800,
+      "mom": -23.59,
+      "search": 33.9,
+      "direct": 40.1,
+      "source": "https://vaneform.com/e/wavegen-ai",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI content repurposing platform: create, edit, schedule, publish and track across platforms, with a free plan. Vaneform keyword samples include generic non-brand queries like 'instagram font generator' (2,680 est. visits)."
+    },
+    {
+      "name": "Renderfire",
+      "domain": "renderfire.com",
+      "visits": 5330,
+      "mom": -71.6,
+      "search": 32.6,
+      "direct": 39.6,
+      "source": "https://vaneform.com/e/renderfire-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI slideshow and short-video generator whose automations schedule slideshows or AI videos from the Growth plan up; Slidemill's comparison says slideshows start at $49. renderfire.com/pricing returned 403 to my fetch."
+    },
+    {
+      "name": "Postdom",
+      "domain": "postdom.com",
+      "visits": 1770,
+      "mom": null,
+      "search": 30.9,
+      "direct": 34.5,
+      "source": "https://vaneform.com/e/postdom-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI slideshow maker that also posts to 9 destinations (TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Facebook Reels, X, Threads, Snapchat Stories, Bluesky); you approve each post and it picks the posting time within your rules."
+    }
+  ]
+}

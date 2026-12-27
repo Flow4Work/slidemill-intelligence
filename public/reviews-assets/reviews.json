@@ -1,0 +1,772 @@
+{
+  "reviews": [],
+  "ratings": [
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/slidemill/reviews",
+      "collectedAt": "2026-12-26",
+      "notes": "G2 seller page shows 0 reviews and a 0.0 average; listed under Social Media Management."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "Capterra",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.capterra.com/p/10305131/Slidemill",
+      "collectedAt": "2026-12-26",
+      "notes": "Listed with Slidemill pricing (from EUR 29.99 Core / EUR 69.99 Pro); Capterra UK page reads \"Based on 0 reviews\"."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "GetApp",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.getapp.com/all-software/a/slidemill",
+      "collectedAt": "2026-12-26",
+      "notes": "GetApp page shows \"No reviews\" and 0 in every rating bucket; \"There are currently 0 user reviews for Slidemill\"."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "Software Advice",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.softwareadvice.com/product/812455-Slidemill",
+      "collectedAt": "2026-12-26",
+      "notes": "Shows \"No reviews yet\"; starting price displayed as EUR 29.99 flat per month, 3-day free trial."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "AlternativeTo",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://alternativeto.net/software/slidemill/about",
+      "collectedAt": "2026-12-26",
+      "notes": "Added by slidemill on 2 Dec 2026; page says \"No comments or reviews, maybe you want to be first?\". Popular alternatives listed: ReelFarm, PostNitro, Genviral."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/slidemill",
+      "collectedAt": "2026-12-26",
+      "notes": "Launched early Dec 2026 (page showed \"Launched 21d ago\", 1 point, 2 followers); reviews tab has no reviews yet."
+    },
+    {
+      "companyId": "slidemill",
+      "company": "Slidemill",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/slidemill.co",
+      "collectedAt": "2026-12-26",
+      "notes": "No Trustpilot profile exists: /review/slidemill.co returned 404 in the browser on 2026-12-26."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-26",
+  "officialSources": [
+    {
+      "url": "https://slidemill.co/tiktok-slideshow-maker",
+      "type": "official website"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5164856-growth-marketer",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6a93489f",
+      "companyId": "reelfarm",
+      "company": "ReelFarm",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Complete scam",
+      "titleI18n": [
+        "Complete scam",
+        "완전한 사기"
+      ],
+      "summary": [
+        "Alleges the founder admitted to years of 30% churn, says the accounts they tested produced no sales, and calls the product a scam.",
+        "창업자가 수년간 이탈률 30%를 인정했다고 주장하며, 테스트한 계정들이 판매를 하나도 못 냈다고 말하고 제품을 사기라고 부른다."
+      ],
+      "text": "Alleges the founder admitted to years of 30% churn, says the accounts they tested produced no sales, and calls the product a scam.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a93489f438b5e688d335016",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a93489f438b5e688d335016",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6adef206",
+      "companyId": "postdom",
+      "company": "Postdom",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Saves me so much time",
+      "titleI18n": [
+        "Saves me so much time",
+        "시간을 엄청나게 아껴줘요"
+      ],
+      "summary": [
+        "A Shopify seller says Postdom produced a whole month of posts in one morning, that their videos get many views and sales are up.",
+        "쇼피파이 판매자가 Postdom으로 한나절 만에 한 달치 게시물을 만들었고, 영상 조회수가 많이 나오며 매출도 올랐다고 말한다."
+      ],
+      "text": "A Shopify seller says Postdom produced a whole month of posts in one morning, that their videos get many views and sales are up.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6adef206a25e5c2a2cf24dcc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adef206a25e5c2a2cf24dcc",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6a47a4bb",
+      "companyId": "autoshorts",
+      "company": "Autoshorts",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "wont let you do a free video when it…",
+      "titleI18n": [
+        "wont let you do a free video when it…",
+        "첫 영상이 무료라고 해놓고 무료 영상을 못 만들게 한다"
+      ],
+      "summary": [
+        "Says the site clearly states the first video is free, but the tool would not let them make one, so they will not use it.",
+        "사이트에 첫 영상은 무료라고 분명히 적혀 있는데 무료 영상을 만들 수 없게 해서 쓰지 않겠다고 말한다."
+      ],
+      "text": "Says the site clearly states the first video is free, but the tool would not let them make one, so they will not use it.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a47a4bb6479ed9a2fa8f5e5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a47a4bb6479ed9a2fa8f5e5",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6a748ff4",
+      "companyId": "autoshorts",
+      "company": "Autoshorts",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-08-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Makes great viral shorts",
+      "titleI18n": [
+        "Makes great viral shorts",
+        "바이럴 쇼츠를 잘 뽑아준다"
+      ],
+      "summary": [
+        "Short positive review: \"Makes great viral shorts\".",
+        "짧은 긍정 리뷰로, 바이럴 쇼츠를 잘 만들어 준다고 평가한다."
+      ],
+      "text": "Short positive review: \"Makes great viral shorts\".",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a748ff407e2727768ec9b28",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a748ff407e2727768ec9b28",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b2d875a",
+      "companyId": "revid",
+      "company": "Revid",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Closed my affiliate account and kept my earned commissions without warning",
+      "titleI18n": [
+        "Closed my affiliate account and kept my earned commissions without warning",
+        "어필리에이트 계정을 예고 없이 닫고 수익금을 가져갔다"
+      ],
+      "summary": [
+        "An affiliate who brought 4 paying signups and 6 commissions says the account was closed without warning and all commissions were declined, even after appealing.",
+        "유료 가입 4건과 커미션 6건을 발생시킨 어필리에이트가 예고 없이 계정이 닫히고, 이의를 제기했는데도 커미션 전액이 거부됐다고 말한다."
+      ],
+      "text": "An affiliate who brought 4 paying signups and 6 commissions says the account was closed without warning and all commissions were declined, even after appealing.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2d875a2c90486cd2ccd980",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2d875a2c90486cd2ccd980",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b1f3111",
+      "companyId": "revid",
+      "company": "Revid",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Waste of money",
+      "titleI18n": [
+        "Waste of money",
+        "돈 낭비"
+      ],
+      "summary": [
+        "Says thousands of credits went into a very detailed prompt and the result was a mess, with avatars that do not move their mouths while speaking.",
+        "아주 상세한 프롬프트에 크레딧을 수천 개 썼는데 결과물은 엉망이었고, 아바타가 말할 때 입도 움직이지 않았다고 말한다."
+      ],
+      "text": "Says thousands of credits went into a very detailed prompt and the result was a mess, with avatars that do not move their mouths while speaking.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1f3111ae6c0b0f669b3f15",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1f3111ae6c0b0f669b3f15",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6a94070d",
+      "companyId": "revid",
+      "company": "Revid",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Low-quality output, credit-trap, zero goodwill",
+      "titleI18n": [
+        "Low-quality output, credit-trap, zero goodwill",
+        "저품질 결과물, 크레딧 함정, goodwill 제로"
+      ],
+      "summary": [
+        "Says output quality is low so credits burn on repeated attempts, and that support refused any refund on a large unused credit balance.",
+        "결과물 품질이 낮아 다시 시도하다 크레딧이 다 타버리고, 남은 크레딧이 많은데도 지원팀이 환불을 일절 거부했다고 말한다."
+      ],
+      "text": "Says output quality is low so credits burn on repeated attempts, and that support refused any refund on a large unused credit balance.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a94070daa4867eb20a970c0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a94070daa4867eb20a970c0",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b230591",
+      "companyId": "arcads",
+      "company": "Arcads AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Shady business practices",
+      "titleI18n": [
+        "Shady business practices",
+        "수상한 영업 방식"
+      ],
+      "summary": [
+        "Says the company refused a refund for an entirely unused renewal month because no cancellation reminder was sent before renewal.",
+        "갱신 전에 해지 안내를 보내지 않았는데도 전혀 쓰지 않은 갱신 월분 환불을 거부했다고 말한다."
+      ],
+      "text": "Says the company refused a refund for an entirely unused renewal month because no cancellation reminder was sent before renewal.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b23059133f8ed0702568555",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b23059133f8ed0702568555",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6af5a164",
+      "companyId": "arcads",
+      "company": "Arcads AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do not recommend this provider at all",
+      "titleI18n": [
+        "Do not recommend this provider at all",
+        "이 업체는 절대 추천하지 않는다"
+      ],
+      "summary": [
+        "Paying EUR 100 a month, says it was impossible to make a high-quality video without burning nearly all the credits, and fixing errors costs more credits or a top-up.",
+        "월 100유로를 내면서도 크레딧을 거의 다 써야 고품질 영상을 만들 수 있었고, 오류를 고치려면 크레딧이 더 들거나 추가 구매를 하라고 했다고 말한다."
+      ],
+      "text": "Paying EUR 100 a month, says it was impossible to make a high-quality video without burning nearly all the credits, and fixing errors costs more credits or a top-up.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af5a164949d30c03dd7cfc0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af5a164949d30c03dd7cfc0",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6abf5d1e",
+      "companyId": "arcads",
+      "company": "Arcads AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Absolute rip off merchants",
+      "titleI18n": [
+        "Absolute rip off merchants",
+        "노골적인 바가지 상인들"
+      ],
+      "summary": [
+        "Says Instagram ads do not make the real cost clear and that uploading your own video, voice and lipsync needs at least GBP 425 a month.",
+        "인스타그램 광고가 실제 비용을 제대로 알려주지 않으며, 본인 영상과 목소리를 올려 립싱크하려면 최소 월 425파운드가 필요하다고 말한다."
+      ],
+      "text": "Says Instagram ads do not make the real cost clear and that uploading your own video, voice and lipsync needs at least GBP 425 a month.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6abf5d1ecda920556062f5c5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6abf5d1ecda920556062f5c5",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6abb15ea",
+      "companyId": "arcads",
+      "company": "Arcads AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "WASTE OF MONEY",
+      "titleI18n": [
+        "WASTE OF MONEY",
+        "돈 낭비"
+      ],
+      "summary": [
+        "Says the 1,000-credit free trial ran out after two 10-second videos and a paid 8,000-credit plan was almost drained by one more 20-second clip.",
+        "1,000크레딧 무료 체험이 10초 영상 두 개 만에 바닥났고, 8,000크레딧 유료 플랜도 20초짜리 영상 하나에 거의 다 소진됐다고 말한다."
+      ],
+      "text": "Says the 1,000-credit free trial ran out after two 10-second videos and a paid 8,000-credit plan was almost drained by one more 20-second clip.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6abb15eacb278b6b64578132",
+      "listingUrl": "https://www.trustpilot.com/reviews/6abb15eacb278b6b64578132",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b2c6914",
+      "companyId": "opusclip",
+      "company": "OpusClip",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is an amazing and wonderful…",
+      "titleI18n": [
+        "This is an amazing and wonderful…",
+        "정말 훌륭하고 멋진…(반어)"
+      ],
+      "summary": [
+        "A 1.5-year customer says a monthly payment was misapplied to an old invoice, credits stayed at zero for days and support only looped them through bot chat.",
+        "1년 반 이용 고객이 월 결제가 이전 인보이스에 잘못 배정돼 며칠째 크레딧이 0이고, 지원은 봇 채팅만 돌려보낸다고 말한다."
+      ],
+      "text": "A 1.5-year customer says a monthly payment was misapplied to an old invoice, credits stayed at zero for days and support only looped them through bot chat.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2c6914cb0bade6ccc4d38e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2c6914cb0bade6ccc4d38e",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b210f94",
+      "companyId": "opusclip",
+      "company": "OpusClip",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unauthorized renewal charge with no…",
+      "titleI18n": [
+        "Unauthorized renewal charge with no…",
+        "승인 없는 갱신 결제, 답 없는 고객센터"
+      ],
+      "summary": [
+        "Reports an unauthorized renewal charge and three days with no answer from customer service, and warns others not to leave card details with the brand.",
+        "승인하지 않은 갱신 결제가 이뤄졌고 사흘째 고객센터 응답이 없었다며, 카드 정보를 맡기지 말라고 경고한다."
+      ],
+      "text": "Reports an unauthorized renewal charge and three days with no answer from customer service, and warns others not to leave card details with the brand.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b210f94364c784387995e4c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b210f94364c784387995e4c",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6aff7ab6",
+      "companyId": "opusclip",
+      "company": "OpusClip",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Editor update disrupts precise editing; still waiting for human support",
+      "titleI18n": [
+        "Editor update disrupts precise editing; still waiting for human support",
+        "에디터 업데이트로 정밀 편집이 깨졌고, 사람 지원은 아직 대기 중"
+      ],
+      "summary": [
+        "A long-time user says an editor update made audio waveforms much harder to see, disrupting precise cuts, and that only an AI agent replied after 24 hours.",
+        "오래 쓴 사용자가 에디터 업데이트로 오디오 파형이 보기 어려워져 정밀 컷 편집이 방해받았고, 24시간이 지나도 AI 상담만 답했다고 말한다."
+      ],
+      "text": "A long-time user says an editor update made audio waveforms much harder to see, disrupting precise cuts, and that only an AI agent replied after 24 hours.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aff7ab619b6ab4debd400d8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aff7ab619b6ab4debd400d8",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6ab74bb3",
+      "companyId": "opusclip",
+      "company": "OpusClip",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "16 emails to cancel and they're still…",
+      "titleI18n": [
+        "16 emails to cancel and they're still…",
+        "해지하겠다고 메일을 16통 보냈는데…"
+      ],
+      "summary": [
+        "Says it took 16 emails over a week to stop a barely used subscription while the card was charged six more times, with replies mostly from an AI support bot.",
+        "거의 쓰지 않은 구독을 해지하려고 일주일간 메일을 16통 보냈고 그사이 카드는 6번 더 결제됐으며, 답장은 대부분 AI 봇이었다고 말한다."
+      ],
+      "text": "Says it took 16 emails over a week to stop a barely used subscription while the card was charged six more times, with replies mostly from an AI support bot.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ab74bb3f1a695d7108df824",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab74bb3f1a695d7108df824",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b29108b",
+      "companyId": "submagic",
+      "company": "Submagic",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Renewed my annual plan for US$276 with no receipt or reminder, then refused a refund",
+      "titleI18n": [
+        "Renewed my annual plan for US$276 with no receipt or reminder, then refused a refund",
+        "연간 플랜을 276달러로 갱신하면서 영수증·안내도 없이 환불을 거부했다"
+      ],
+      "summary": [
+        "Says the annual plan renewed at US$276 with no receipt or renewal reminder all year, and that support refused a refund the next day, citing auto-renewal terms.",
+        "연간 플랜이 276달러로 갱신됐는데 1년 내내 영수증이나 갱신 안내가 없었고, 다음 날 요청한 환불을 자동갱신 약관을 들어 거부했다고 말한다."
+      ],
+      "text": "Says the annual plan renewed at US$276 with no receipt or renewal reminder all year, and that support refused a refund the next day, citing auto-renewal terms.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b29108ba7e1adceefcb54dd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b29108ba7e1adceefcb54dd",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b062ee0",
+      "companyId": "submagic",
+      "company": "Submagic",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Most glitchy software I've used",
+      "titleI18n": [
+        "Most glitchy software I've used",
+        "내가 써본 소프트웨어 중 가장 버그가 많다"
+      ],
+      "summary": [
+        "Says the tool glitches constantly and forces redoing work, and that support stopped responding after an initially helpful start.",
+        "버그가 너무 자주 생겨 작업을 반복해야 하고, 처음엔 친절하던 지원팀이 이후 응답을 멈췄다고 말한다."
+      ],
+      "text": "Says the tool glitches constantly and forces redoing work, and that support stopped responding after an initially helpful start.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b062ee060dc8d7caaa80c18",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b062ee060dc8d7caaa80c18",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b2a9bc4",
+      "companyId": "holo",
+      "company": "Holo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is not what they claim",
+      "titleI18n": [
+        "This is not what they claim",
+        "홍보와 전혀 다르다"
+      ],
+      "summary": [
+        "Says the app is built to waste time and credits, does not automate on its own, and pushes top-ups to squeeze more money.",
+        "앱이 시간과 크레딧을 낭비하도록 만들어졌고 스스로 자동화하지 않으며, 충전을 유도해 돈을 더 빼간다고 말한다."
+      ],
+      "text": "Says the app is built to waste time and credits, does not automate on its own, and pushes top-ups to squeeze more money.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2a9bc4ad2c4bd3a9c939a7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a9bc4ad2c4bd3a9c939a7",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b295f91",
+      "companyId": "holo",
+      "company": "Holo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disappointing Customer Service and Extremely Restrictive Refund Policy",
+      "titleI18n": [
+        "Disappointing Customer Service and Extremely Restrictive Refund Policy",
+        "실망스러운 고객 응대와 지나치게 엄격한 환불 정책"
+      ],
+      "summary": [
+        "Bought a six-month US$116 plan, used only six images and still had 98.6% of credits left, and says Holo refused even a partial refund the next day.",
+        "116달러 6개월 플랜을 사서 이미지 여섯 장만 만들고 크레딧 98.6%가 남았는데, 다음 날 요청한 부분 환불조차 거부했다고 말한다."
+      ],
+      "text": "Bought a six-month US$116 plan, used only six images and still had 98.6% of credits left, and says Holo refused even a partial refund the next day.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b295f918e48feac23d15206",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b295f918e48feac23d15206",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "tp-6b24046b",
+      "companyId": "holo",
+      "company": "Holo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "too expensive",
+      "titleI18n": [
+        "too expensive",
+        "너무 비싸다"
+      ],
+      "summary": [
+        "Says Holo is too expensive and the results are nowhere near what the ads show.",
+        "너무 비싸고 결과물이 광고와는 전혀 다르다고 말한다."
+      ],
+      "text": "Says Holo is too expensive and the results are nowhere near what the ads show.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b24046bae3a74649b22ee55",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b24046bae3a74649b22ee55",
+      "collectedAt": "2026-12-26"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "reelfarm",
+      "company": "ReelFarm",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/reel.farm",
+      "collectedAt": "2026-12-26",
+      "notes": "TrustScore 3.2 from 1 review (1-star, Aug 2026), unclaimed profile; Product Hunt shows 3.0 from 2 reviews and G2 shows 0 reviews."
+    },
+    {
+      "companyId": "reelfarm",
+      "company": "ReelFarm",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/sellers/reelfarm",
+      "collectedAt": "2026-12-26",
+      "notes": "G2 seller page shows 0 reviews and a 0.0 average."
+    },
+    {
+      "companyId": "postdom",
+      "company": "Postdom",
+      "platform": "Trustpilot",
+      "rating": 3.7,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/postdom.com",
+      "collectedAt": "2026-12-26",
+      "notes": "TrustScore 3.7 from 1 review (5-star, 2026-10-26); claimed profile; no Product Hunt reviews."
+    },
+    {
+      "companyId": "cinerads",
+      "company": "CineRads",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/cinerads.com",
+      "collectedAt": "2026-12-26",
+      "notes": "Claimed Trustpilot profile with no reviews yet (\"Be the first to review cinerads.com\")."
+    },
+    {
+      "companyId": "postnitro",
+      "company": "PostNitro",
+      "platform": "Trustpilot",
+      "rating": 4.2,
+      "reviewCount": 7,
+      "url": "https://www.trustpilot.com/review/postnitro.ai",
+      "collectedAt": "2026-12-26",
+      "notes": "TrustScore 4.2 from 7 reviews, 2 in the last 12 months; all 7 reviews on the page are 5-star and none is dated inside H2 2026."
+    },
+    {
+      "companyId": "autoshorts",
+      "company": "Autoshorts",
+      "platform": "Trustpilot",
+      "rating": 3.4,
+      "reviewCount": 14,
+      "url": "https://www.trustpilot.com/review/autoshorts.ai",
+      "collectedAt": "2026-12-26",
+      "notes": "TrustScore 3.4 from 14 reviews, 5 in the last 12 months, unclaimed profile; 2 reviews dated in H2 2026 (one 1-star, one 5-star)."
+    },
+    {
+      "companyId": "genviral",
+      "company": "Genviral",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/genviral/reviews",
+      "collectedAt": "2026-12-26",
+      "notes": "G2 shows 0 reviews (last updated 27 Nov 2026); no Trustpilot profile (404). Genviral publishes its own page of 35 curated testimonials, mostly X posts."
+    },
+    {
+      "companyId": "revid",
+      "company": "Revid",
+      "platform": "Trustpilot",
+      "rating": 3.8,
+      "reviewCount": 316,
+      "url": "https://www.trustpilot.com/review/revid.ai",
+      "collectedAt": "2026-12-26",
+      "notes": "Adjacent competitor (AI faceless video/slideshow generator). TrustScore 3.8 from 316 reviews, 212 in the last 12 months."
+    },
+    {
+      "companyId": "arcads",
+      "company": "Arcads AI",
+      "platform": "Trustpilot",
+      "rating": 2.5,
+      "reviewCount": 200,
+      "url": "https://www.trustpilot.com/review/arcads.ai",
+      "collectedAt": "2026-12-26",
+      "notes": "Adjacent competitor (AI UGC video ads). TrustScore 2.5 from 200 reviews, 144 in the last 12 months; most recent page of 20 reviews is dominated by 1-star billing complaints."
+    },
+    {
+      "companyId": "opusclip",
+      "company": "OpusClip",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 551,
+      "url": "https://www.trustpilot.com/review/opus.pro",
+      "collectedAt": "2026-12-26",
+      "notes": "Adjacent competitor (AI clipping of long videos into shorts). TrustScore 3.9 from 551 reviews, 361 in the last 12 months."
+    },
+    {
+      "companyId": "submagic",
+      "company": "Submagic",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 872,
+      "url": "https://www.trustpilot.com/review/submagic.co",
+      "collectedAt": "2026-12-26",
+      "notes": "Adjacent competitor (short-form video captions and editing). TrustScore 4.5 from 872 reviews, 217 in the last 12 months."
+    },
+    {
+      "companyId": "holo",
+      "company": "Holo",
+      "platform": "Trustpilot",
+      "rating": 4.3,
+      "reviewCount": 1464,
+      "url": "https://www.trustpilot.com/review/tryholo.ai",
+      "collectedAt": "2026-12-26",
+      "notes": "Adjacent competitor (AI social media marketing agent). TrustScore 4.3 from 1,464 reviews, 1,230 in the last 12 months; several 1-2 star reviews in H2 2026 about credit burn and refunds."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-26",
+    "pages": [],
+    "counts": {
+      "reelfarm": 1,
+      "postdom": 1,
+      "autoshorts": 2,
+      "revid": 3,
+      "arcads": 4,
+      "opusclip": 4,
+      "submagic": 2,
+      "holo": 3
+    }
+  },
+  "brandLogos": {
+    "slidemill": "/brand/agent-mochi.webp",
+    "reelfarm": "",
+    "postdom": "",
+    "cinerads": "",
+    "postnitro": "",
+    "autoshorts": "",
+    "genviral": "",
+    "revid": "",
+    "arcads": "",
+    "opusclip": "",
+    "submagic": "",
+    "holo": ""
+  },
+  "names": {
+    "slidemill": "Slidemill",
+    "reelfarm": "ReelFarm",
+    "postdom": "Postdom",
+    "cinerads": "CineRads",
+    "postnitro": "PostNitro",
+    "autoshorts": "Autoshorts",
+    "genviral": "Genviral",
+    "revid": "Revid",
+    "arcads": "Arcads AI",
+    "opusclip": "OpusClip",
+    "submagic": "Submagic",
+    "holo": "Holo"
+  },
+  "profiles": {
+    "slidemill": {
+      "model": [
+        "AI social content tool: TikTok slideshow maker and auto-poster",
+        "AI 소셜 콘텐츠 도구: 틱톡 슬라이드쇼 제작·자동 게시"
+      ],
+      "price": [
+        "From $0",
+        "시작가 $0"
+      ],
+      "priceUrl": "https://slidemill.co/tiktok-slideshow-maker",
+      "difference": [
+        "Slidemill is an AI TikTok slideshow maker for founders, app makers and small businesses: it writes, designs and posts TikTok photo slideshows and Instagram carousels about your product on a schedule, starting from a library of 347 real viral slideshows.",
+        "Slidemill은 창업자·앱 개발자·소규모 사업자를 위한 AI 틱톡 슬라이드쇼 제작 도구다. 실제로 터진 슬라이드쇼 347개를 출발점으로 삼아 제품을 소개하는 틱톡 포토 슬라이드쇼와 인스타그램 캐러셀을 쓰고, 디자인하고, 정해진 시간에 게시한다."
+      ]
+    }
+  },
+  "ownId": "slidemill"
+}

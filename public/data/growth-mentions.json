@@ -1,0 +1,648 @@
+{
+  "checkedAt": "2026-12-26",
+  "contentPages": [
+    [
+      "Slidemill: AI TikTok slideshow maker that writes and posts for you",
+      "Slidemill: 직접 쓰고 게시까지 하는 AI 틱톡 슬라이드쇼 메이커",
+      "https://slidemill.co"
+    ],
+    [
+      "Pricing (December 2026): plans, limits and the free trial",
+      "요금제(2026년 12월): 플랜·사용 한도·무료 체험",
+      "https://slidemill.co/pricing"
+    ],
+    [
+      "TikTok slideshow examples: 347 real viral posts by niche, with views",
+      "틱톡 슬라이드쇼 예시: 니치별 실제 바이럴 게시물 347개와 조회수",
+      "https://slidemill.co/examples"
+    ],
+    [
+      "Best TikTok slideshow makers for 2027: 18 tools compared",
+      "2027년 최고의 틱톡 슬라이드쇼 도구: 18종 비교",
+      "https://slidemill.co/compare/best-tiktok-slideshow-tools"
+    ],
+    [
+      "TikTok slideshow hooks by niche: 347 first slides from real posts",
+      "니치별 틱톡 슬라이드쇼 훅: 실제 게시물의 첫 슬라이드 347개",
+      "https://slidemill.co/hooks"
+    ],
+    [
+      "TikTok slideshow formats: 8 formats from 347 real posts",
+      "틱톡 슬라이드쇼 포맷: 실제 347개 게시물에서 나온 8가지 형식",
+      "https://slidemill.co/formats"
+    ],
+    [
+      "TikTok slideshow research: weekly data studies",
+      "틱톡 슬라이드쇼 리서치: 매주 발표하는 데이터 연구",
+      "https://slidemill.co/research"
+    ],
+    [
+      "Free TikTok slideshow tools (16 free tools, no sign-up)",
+      "무료 틱톡 슬라이드쇼 도구 16종(가입 불필요)",
+      "https://slidemill.co/tools"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "ReelFarm",
+      "price": "$19/mo (Starter, 25 slideshows); tiers up to $349/mo",
+      "free": [
+        "AI-agentic TikTok slideshow and Instagram carousel tool with MCP access from Claude, ChatGPT and other agents; posts on autopilot and is the cheapest of the auto-posting tools in Slidemill's own comparison (from $19/month).",
+        "MCP를 지원하는 AI 틱톡 슬라이드쇼·인스타그램 캐러셀 도구. 클로드·챗GPT 등 에이전트에서 호출할 수 있고 예약 자동 게시를 하며, Slidemill 비교표 기준 자동 게시 도구 중 가장 저렴하다($19/월부터)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://reel.farm/",
+      "note": [
+        "AI-agentic TikTok slideshow and Instagram carousel tool with MCP access from Claude, ChatGPT and other agents; posts on autopilot and is the cheapest of the auto-posting tools in Slidemill's own comparison (from $19/month).",
+        "MCP를 지원하는 AI 틱톡 슬라이드쇼·인스타그램 캐러셀 도구. 클로드·챗GPT 등 에이전트에서 호출할 수 있고 예약 자동 게시를 하며, Slidemill 비교표 기준 자동 게시 도구 중 가장 저렴하다($19/월부터)."
+      ]
+    },
+    {
+      "name": "Genviral",
+      "price": "$29/mo (from); $49, $99, $199 tiers shown",
+      "free": [
+        "Mobile-app growth marketing platform: AI carousel generator plus scheduling to 10 platforms (TikTok, Instagram, YouTube, Facebook, LinkedIn, Pinterest, X, Bluesky, Mastodon, Telegram); free to sign up, autopilot from Professional up.",
+        "앱 성장 마케팅 플랫폼. AI 캐러셀 생성기와 틱톡·인스타그램·유튜브·링크드인 등 10개 플랫폼 예약 게시를 제공한다. 무료 가입이 가능하고 오토파일럿은 Professional 플랜부터다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.genviral.io/pricing",
+      "note": [
+        "Mobile-app growth marketing platform: AI carousel generator plus scheduling to 10 platforms (TikTok, Instagram, YouTube, Facebook, LinkedIn, Pinterest, X, Bluesky, Mastodon, Telegram); free to sign up, autopilot from Professional up.",
+        "앱 성장 마케팅 플랫폼. AI 캐러셀 생성기와 틱톡·인스타그램·유튜브·링크드인 등 10개 플랫폼 예약 게시를 제공한다. 무료 가입이 가능하고 오토파일럿은 Professional 플랜부터다."
+      ]
+    },
+    {
+      "name": "SlideStorm",
+      "price": "$19/mo",
+      "free": [
+        "TikTok slideshow generator that connects TikTok accounts and describes itself as a TikTok scheduler; also sells one-time credit packs. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page read 20 Dec 2026.",
+        "틱톡 슬라이드쇼 생성기로 틱톡 계정을 연동해 예약 게시 기능을 제공하며 원타임 크레딧 팩도 판매한다. 내 조회에서 /pricing이 404를 반환해 가격은 Slidemill 비교표(2026-12-20 확인) 기준."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://slidemill.co/compare/best-tiktok-slideshow-tools",
+      "note": [
+        "TikTok slideshow generator that connects TikTok accounts and describes itself as a TikTok scheduler; also sells one-time credit packs. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page read 20 Dec 2026.",
+        "틱톡 슬라이드쇼 생성기로 틱톡 계정을 연동해 예약 게시 기능을 제공하며 원타임 크레딧 팩도 판매한다. 내 조회에서 /pricing이 404를 반환해 가격은 Slidemill 비교표(2026-12-20 확인) 기준."
+      ]
+    },
+    {
+      "name": "ReelMoney",
+      "price": "$0 free plan; Growth $29/mo (launch price, list $39); Professional $49/mo (launch, list $79)",
+      "free": [
+        "TikTok slideshow generator for product marketing with a free-forever plan; has widened into AI video utilities (watermark removers, text to speech) and Vaneform's keyword samples for it are led by 'reel money watermark remover' (1,310 est. visits).",
+        "제품 마케팅용 틱톡 슬라이드쇼 생성기로 평생 무료 플랜이 있다. 워터마크 제거·TTS 같은 AI 영상 도구로 영역을 넓혔고, Vaneform 키워드 샘플 1위도 'reel money watermark remover'(추정 1,310회)다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://reel.money/pricing",
+      "note": [
+        "TikTok slideshow generator for product marketing with a free-forever plan; has widened into AI video utilities (watermark removers, text to speech) and Vaneform's keyword samples for it are led by 'reel money watermark remover' (1,310 est. visits).",
+        "제품 마케팅용 틱톡 슬라이드쇼 생성기로 평생 무료 플랜이 있다. 워터마크 제거·TTS 같은 AI 영상 도구로 영역을 넓혔고, Vaneform 키워드 샘플 1위도 'reel money watermark remover'(추정 1,310회)다."
+      ]
+    },
+    {
+      "name": "SlideReels",
+      "price": "$15/mo (yearly)",
+      "free": [
+        "Simple TikTok slideshow maker that sends posts to a TikTok account; no scheduling mentioned on its site. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page.",
+        "틱톡 계정으로 게시물을 보내는 단순한 틱톡 슬라이드쇼 메이커. 자사 사이트에 예약 게시 언급이 없다. /pricing 조회가 404여서 가격은 Slidemill 비교표 기준."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://slidemill.co/compare/best-tiktok-slideshow-tools",
+      "note": [
+        "Simple TikTok slideshow maker that sends posts to a TikTok account; no scheduling mentioned on its site. Its /pricing URL returned 404 to my fetch; price is from Slidemill's comparison page.",
+        "틱톡 계정으로 게시물을 보내는 단순한 틱톡 슬라이드쇼 메이커. 자사 사이트에 예약 게시 언급이 없다. /pricing 조회가 404여서 가격은 Slidemill 비교표 기준."
+      ]
+    },
+    {
+      "name": "WaveGen",
+      "price": "$49/mo (from); $99, $199 tiers; free plan",
+      "free": [
+        "AI content repurposing platform: create, edit, schedule, publish and track across platforms, with a free plan. Vaneform keyword samples include generic non-brand queries like 'instagram font generator' (2,680 est. visits).",
+        "콘텐츠 재가공 AI 플랫폼. 생성·편집·예약·게시·성과 추적을 제공하고 무료 플랜이 있다. Vaneform 키워드 샘플에 'instagram font generator'(추정 2,680회) 같은 비브랜드 일반 검색어가 잡힌다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://wavegen.ai/pricing",
+      "note": [
+        "AI content repurposing platform: create, edit, schedule, publish and track across platforms, with a free plan. Vaneform keyword samples include generic non-brand queries like 'instagram font generator' (2,680 est. visits).",
+        "콘텐츠 재가공 AI 플랫폼. 생성·편집·예약·게시·성과 추적을 제공하고 무료 플랜이 있다. Vaneform 키워드 샘플에 'instagram font generator'(추정 2,680회) 같은 비브랜드 일반 검색어가 잡힌다."
+      ]
+    },
+    {
+      "name": "CineRads",
+      "price": "$18/mo (Starter, monthly; $210/yr)",
+      "free": [
+        "TikTok-first AI ad creative tool that posts to TikTok every day; site claims 850+ SaaS founders posting daily and 3 free generations without a card. No Vaneform report found (vaneform.com/e/cinerads-com returned 404).",
+        "틱톡 중심의 AI 광고 소재 도구로 매일 틱톡에 자동 게시한다. 사이트는 '매일 게시하는 SaaS 창업자 850명+'와 카드 없이 무료 3회 생성을 내세운다. Vaneform 리포트는 없다(/e/cinerads-com 404)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.cinerads.com/pricing",
+      "note": [
+        "TikTok-first AI ad creative tool that posts to TikTok every day; site claims 850+ SaaS founders posting daily and 3 free generations without a card. No Vaneform report found (vaneform.com/e/cinerads-com returned 404).",
+        "틱톡 중심의 AI 광고 소재 도구로 매일 틱톡에 자동 게시한다. 사이트는 '매일 게시하는 SaaS 창업자 850명+'와 카드 없이 무료 3회 생성을 내세운다. Vaneform 리포트는 없다(/e/cinerads-com 404)."
+      ]
+    },
+    {
+      "name": "HypeSlide",
+      "price": "$9/mo",
+      "free": [
+        "Remakes slideshows that already got views for your product or account; research is unlimited on every plan and the site frames cost as about $0.22 a slideshow. No Vaneform report found (404).",
+        "이미 조회수를 얻은 슬라이드쇼를 내 제품·계정용으로 다시 만드는 도구. 모든 플랜에서 리서치가 무제한이고 사이트는 슬라이드쇼당 약 $0.22로 홍보한다. Vaneform 리포트는 없다(404)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://hypeslide.com/pricing",
+      "note": [
+        "Remakes slideshows that already got views for your product or account; research is unlimited on every plan and the site frames cost as about $0.22 a slideshow. No Vaneform report found (404).",
+        "이미 조회수를 얻은 슬라이드쇼를 내 제품·계정용으로 다시 만드는 도구. 모든 플랜에서 리서치가 무제한이고 사이트는 슬라이드쇼당 약 $0.22로 홍보한다. Vaneform 리포트는 없다(404)."
+      ]
+    },
+    {
+      "name": "ClonBot",
+      "price": "$99/mo (Starter), per Slidemill's comparison page",
+      "free": [
+        "Builds and posts one app-focused slideshow a day 'on autopilot' and includes Claude/MCP access on every plan. Its pricing numbers render client-side, so I could not read the plan price from its own HTML; $99/mo (Starter) is from Slidemill's comparison read 20 Dec 2026, and ClonBot's page says a post costs about $3.30 on Starter. No Vaneform report (404).",
+        "앱 홍보용 슬라이드쇼를 하루 한 개씩 '오토파일럿'으로 만들어 게시하고 모든 플랜에 클로드/MCP 접근이 포함된다. 가격이 클라이언트에서 렌더돼 자사 HTML에서 금액을 읽지 못했다. $99/월(Starter)은 Slidemill 비교표(2026-12-20 확인) 기준이며, 자사 페이지는 Starter에서 게시물당 약 $3.30이라고 밝힌다. Vaneform 리포트 없음(404)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://slidemill.co/compare/best-tiktok-slideshow-tools",
+      "note": [
+        "Builds and posts one app-focused slideshow a day 'on autopilot' and includes Claude/MCP access on every plan. Its pricing numbers render client-side, so I could not read the plan price from its own HTML; $99/mo (Starter) is from Slidemill's comparison read 20 Dec 2026, and ClonBot's page says a post costs about $3.30 on Starter. No Vaneform report (404).",
+        "앱 홍보용 슬라이드쇼를 하루 한 개씩 '오토파일럿'으로 만들어 게시하고 모든 플랜에 클로드/MCP 접근이 포함된다. 가격이 클라이언트에서 렌더돼 자사 HTML에서 금액을 읽지 못했다. $99/월(Starter)은 Slidemill 비교표(2026-12-20 확인) 기준이며, 자사 페이지는 Starter에서 게시물당 약 $3.30이라고 밝힌다. Vaneform 리포트 없음(404)."
+      ]
+    },
+    {
+      "name": "Renderfire",
+      "price": "$29/mo (slideshows from $49)",
+      "free": [
+        "AI slideshow and short-video generator whose automations schedule slideshows or AI videos from the Growth plan up; Slidemill's comparison says slideshows start at $49. renderfire.com/pricing returned 403 to my fetch.",
+        "AI 슬라이드쇼·숏폼 영상 생성기로, Growth 플랜부터 슬라이드쇼나 AI 영상을 예약하는 자동화를 제공한다. Slidemill 비교표는 슬라이드쇼가 $49부터라고 적는다. renderfire.com/pricing 조회는 403을 반환했다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://slidemill.co/compare/best-tiktok-slideshow-tools",
+      "note": [
+        "AI slideshow and short-video generator whose automations schedule slideshows or AI videos from the Growth plan up; Slidemill's comparison says slideshows start at $49. renderfire.com/pricing returned 403 to my fetch.",
+        "AI 슬라이드쇼·숏폼 영상 생성기로, Growth 플랜부터 슬라이드쇼나 AI 영상을 예약하는 자동화를 제공한다. Slidemill 비교표는 슬라이드쇼가 $49부터라고 적는다. renderfire.com/pricing 조회는 403을 반환했다."
+      ]
+    },
+    {
+      "name": "Autovirality",
+      "price": "$29/mo",
+      "free": [
+        "Generates, schedules and posts slides with scheduled workflows across TikTok, Instagram, YouTube, LinkedIn and Facebook. Slidemill's comparison lists $29/month and no free trial; its own pricing page renders plan amounts client-side. Vaneform page exists but the report was blank ('Updating report…') on both tries.",
+        "틱톡·인스타그램·유튜브·링크드인·페이스북에 슬라이드를 생성·예약·게시하는 워크플로 도구. Slidemill 비교표는 $29/월·무료 체험 없음으로 적고, 자사 가격 페이지 금액은 클라이언트 렌더다. Vaneform 페이지는 있으나 두 번 모두 리포트가 비어 있었다('Updating report…')."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://slidemill.co/compare/best-tiktok-slideshow-tools",
+      "note": [
+        "Generates, schedules and posts slides with scheduled workflows across TikTok, Instagram, YouTube, LinkedIn and Facebook. Slidemill's comparison lists $29/month and no free trial; its own pricing page renders plan amounts client-side. Vaneform page exists but the report was blank ('Updating report…') on both tries.",
+        "틱톡·인스타그램·유튜브·링크드인·페이스북에 슬라이드를 생성·예약·게시하는 워크플로 도구. Slidemill 비교표는 $29/월·무료 체험 없음으로 적고, 자사 가격 페이지 금액은 클라이언트 렌더다. Vaneform 페이지는 있으나 두 번 모두 리포트가 비어 있었다('Updating report…')."
+      ]
+    },
+    {
+      "name": "Postdom",
+      "price": "$9.99/mo (from); $39, $99, $229 tiers",
+      "free": [
+        "AI slideshow maker that also posts to 9 destinations (TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Facebook Reels, X, Threads, Snapchat Stories, Bluesky); you approve each post and it picks the posting time within your rules.",
+        "AI 슬라이드쇼 메이커로 틱톡·인스타그램 릴스·유튜브 쇼츠·링크드인·X·스레드 등 9곳에 게시한다. 각 게시물을 승인하면 규칙 안에서 게시 시각을 골라 준다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://postdom.com/pricing",
+      "note": [
+        "AI slideshow maker that also posts to 9 destinations (TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Facebook Reels, X, Threads, Snapchat Stories, Bluesky); you approve each post and it picks the posting time within your rules.",
+        "AI 슬라이드쇼 메이커로 틱톡·인스타그램 릴스·유튜브 쇼츠·링크드인·X·스레드 등 9곳에 게시한다. 각 게시물을 승인하면 규칙 안에서 게시 시각을 골라 준다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Show HN: Reelbase – Create Viral TikTok Slideshows in Seconds",
+        "Show HN: Reelbase – Create Viral TikTok Slideshows in Seconds"
+      ],
+      "url": "https://news.ycombinator.com/item?id=46463327",
+      "note": [
+        "A competing TikTok-slideshow generator launch that drew 3 points and no comments, showing how little HN attention the category gets.",
+        "틱톡 슬라이드쇼 생성기 경쟁 제품의 런치 글로, 3포인트·댓글 0개에 그쳐 HN에서 이 카테고리의 관심이 얼마나 낮은지 보여준다."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Fyslide – a local desktop app that turns one topic into TikTok slideshows",
+        "Show HN: Fyslide – a local desktop app that turns one topic into TikTok slideshows"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50377846",
+      "note": [
+        "A desktop alternative in the same niche launched in November 2026 with 1 point and no comments.",
+        "같은 분야의 데스크톱 대안 제품이 2026년 11월에 1포인트·댓글 0개로 조용히 런치됐다."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Blog post and slideshow automatic generator",
+        "Show HN: Blog post and slideshow automatic generator"
+      ],
+      "url": "https://news.ycombinator.com/item?id=48191228",
+      "note": [
+        "Slidio, a blog-post-plus-slideshow generator, posted to Show HN with 1 point and no discussion.",
+        "블로그 글과 슬라이드쇼를 함께 생성하는 Slidio가 HN 쇼케이스에 1포인트로 올라왔고 논의는 없었다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "Wellfound (company)",
+      "url": "https://wellfound.com/company/slidemill",
+      "kind": [
+        "Official company profile",
+        "공식 기업 프로필"
+      ]
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/products/slidemill",
+      "kind": [
+        "Official profile (listed in the site's Organization sameAs; page returned 403 to my fetch)",
+        "공식 프로필(사이트 Organization sameAs에 등록, 내 조회는 403)"
+      ]
+    },
+    {
+      "name": "Instagram @slidemill.co",
+      "url": "https://www.instagram.com/slidemill.co/",
+      "kind": [
+        "Official profile (listed in sameAs)",
+        "공식 프로필(sameAs에 등록)"
+      ]
+    },
+    {
+      "name": "Instagram @slide.mill",
+      "url": "https://www.instagram.com/slide.mill/",
+      "kind": [
+        "Official profile (listed in sameAs)",
+        "공식 프로필(sameAs에 등록)"
+      ]
+    },
+    {
+      "name": "GitHub slidemill-mcp",
+      "url": "https://github.com/azyryaev-ux/slidemill-mcp",
+      "kind": [
+        "Official repository for the Slidemill MCP server",
+        "Slidemill MCP 서버 공식 저장소"
+      ]
+    },
+    {
+      "name": "GitHub viral-slideshow-dataset",
+      "url": "https://github.com/azyryaev-ux/viral-slideshow-dataset",
+      "kind": [
+        "Official dataset repository (listed in sameAs)",
+        "공식 데이터셋 저장소(sameAs에 등록)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Offer the editor before the card",
+        "카드 없이 먼저 편집기 체험"
+      ],
+      "body": [
+        "The homepage promises free slideshows with no account and no card, three a day, and then the only next step is a 3-day trial. Slidemill's own reviews page states there is no free plan and the trial needs a card, so visitors who just made a slideshow hit a paid wall.",
+        "홈은 계정과 카드 없이 하루 세 번 무료로 슬라이드쇼를 만들 수 있다고 안내하지만, 다음 단계는 3일 체험뿐입니다. 리뷰 페이지는 무료 플랜이 없고 체험에 카드가 필요하다고 밝히고 있어, 슬라이드쇼를 막 만든 방문자가 유료 벽을 만납니다."
+      ],
+      "hypothesis": [
+        "A no-card path from the free slideshow into a saved workspace will lift trial starts without lowering trial-to-paid.",
+        "무료 슬라이드쇼에서 카드 없이 저장된 작업공간으로 이어지는 경로를 만들면 체험→유료 전환을 떨어뜨리지 않으면서 체험 시작이 늘어납니다."
+      ],
+      "test": [
+        "A/B the hero call to action on the homepage: free slideshow first against trial first, 50/50, until each arm has 400 sessions or two weeks.",
+        "홈 첫 화면 버튼을 무료 슬라이드쇼 우선과 체험 우선으로 50 대 50 A/B 테스트하고, 각 안이 400세션 또는 2주에 도달하면 종료합니다."
+      ],
+      "kpi": [
+        "Trial start rate per arm.",
+        "안별 체험 시작률."
+      ],
+      "guardrail": [
+        "Trial-to-paid rate stays at or above the current baseline.",
+        "체험→유료 전환율이 현재 기준선 이상 유지."
+      ],
+      "evidence": {
+        "audit": [
+          "trial-card-required",
+          "no-free-plan"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 2,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Collect independent reviews first",
+        "독립 리뷰부터 확보"
+      ],
+      "body": [
+        "The reviews page says that as of 22 December 2026 Slidemill has no independent reviews to link to, and the homepage compares itself to a founder-run product with 100M+ views but no third-party proof. Buyers who check reviews find nothing outside the company.",
+        "리뷰 페이지는 2026년 12월 22일 기준 연결할 독립 리뷰가 없다고 밝히고, 홈은 1억 뷰 이상이라는 자체 주장만 있습니다. 리뷰를 확인하는 구매자는 회사 밖의 근거를 찾지 못합니다."
+      ],
+      "hypothesis": [
+        "Five or more independent reviews, linked from the reviews page and shown beside pricing, will raise pricing-page trial starts.",
+        "독립 리뷰 5개 이상을 확보해 리뷰 페이지에 링크하고 가격 옆에 보여 주면 가격 페이지 체험 시작이 늘어납니다."
+      ],
+      "test": [
+        "Ask trial users who posted slides for a review over 30 days; once five exist, A/B a proof strip on pricing against no strip for two weeks.",
+        "30일 동안 슬라이드쇼를 게시한 체험 사용자에게 리뷰를 부탁하고, 5개가 모이면 가격 페이지에 근거 띠를 넣은 안과 없는 안을 2주간 A/B 테스트합니다."
+      ],
+      "kpi": [
+        "Pricing-page trial start rate and independent review count.",
+        "가격 페이지 체험 시작률과 독립 리뷰 수."
+      ],
+      "guardrail": [
+        "No incentive tied to a positive rating; negative reviews are answered, not hidden.",
+        "긍정 평가 대가의 혜택 금지, 부정 리뷰는 숨기지 않고 답변."
+      ],
+      "evidence": {
+        "audit": [
+          "no-independent-reviews"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          1,
+          2
+        ],
+        "keywords": 1,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Win answers in AI assistants",
+        "AI 비서 답변에 인용되기"
+      ],
+      "body": [
+        "Slidemill's robots.txt explicitly allows OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot and other AI crawlers, and the homepage lists Claude, ChatGPT, Cursor and Codex as integrations. The site already invites AI crawlers but has no short answer block for the questions buyers ask an assistant, such as which platforms it posts to or how it compares with ReelFarm.",
+        "슬라이드밀 robots.txt는 OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot 등 AI 크롤러를 명시적으로 허용하고, 홈은 Claude·ChatGPT·Cursor·Codex를 연동으로 소개합니다. AI 크롤러는 이미 허용하지만, 지원 플랫폼이나 ReelFarm 비교처럼 비서에게 묻는 질문에 대한 짧은 답변 블록은 없습니다."
+      ],
+      "hypothesis": [
+        "A question-and-answer block with a dated comparison table on pricing and compare pages will increase signups referred by AI assistants.",
+        "가격·비교 페이지에 날짜가 붙은 비교 표와 문답 블록을 넣으면 AI 비서 경유 가입이 늘어납니다."
+      ],
+      "test": [
+        "Add the block to half of the compare pages for 30 days and compare AI-assistant referral sessions and signups with the unchanged pages.",
+        "비교 페이지 절반에 30일간 블록을 넣고, 그대로 둔 페이지와 AI 비서 유입 세션·가입을 비교합니다."
+      ],
+      "kpi": [
+        "Share of signups from AI assistant referrers.",
+        "AI 비서 경유 가입 비중."
+      ],
+      "guardrail": [
+        "Facts stay dated and sourced from other tools' own sites, as the about page promises.",
+        "모든 사실은 다른 툴 자체 사이트 기준 날짜와 출처를 유지."
+      ],
+      "evidence": {
+        "audit": [
+          "ai-crawlers-allowed",
+          "compare-pages-dated"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          1,
+          3
+        ],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Make each study a one-page pitch",
+        "스터디를 한 장 제안서로"
+      ],
+      "body": [
+        "The research page already publishes a weekly study with a frozen sample and a downloadable CSV by subject (five studies from 1 to 22 December 2026, 100 to 315 posts each). A pitch that is only a link asks a busy newsletter editor to work out why it matters.",
+        "리서치 페이지는 이미 주제별로 표본을 고정한 주간 스터디와 CSV를 발행합니다(2026년 12월 1일~22일 다섯 편, 각 100~315개 게시물). 링크만 보내는 제안은 바쁜 뉴스레터 편집자에게 왜 중요한지 스스로 판단하게 만듭니다."
+      ],
+      "hypothesis": [
+        "Leading with one chart and three bullets in the email body will raise reply rate over a link-only pitch.",
+        "메일 본문에 차트 하나와 세 줄 요약을 먼저 두면 링크만 보낸 제안보다 회신률이 높아집니다."
+      ],
+      "test": [
+        "Pitch 40 outlets, 20 with the one-page lead and 20 with the link-only email, alternating by outlet size.",
+        "40개 매체에 제안하되 20곳은 한 장 요약형, 20곳은 링크형으로 보내고 매체 규모 순으로 번갈아 배정합니다."
+      ],
+      "kpi": [
+        "Reply rate and study downloads per pitch.",
+        "제안당 회신률과 스터디 다운로드 수."
+      ],
+      "guardrail": [
+        "Never change a frozen study's numbers after publication.",
+        "발행 후 고정된 스터디 수치는 절대 바꾸지 않습니다."
+      ],
+      "evidence": {
+        "audit": [
+          "weekly-data-study",
+          "research-csv"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          3
+        ],
+        "keywords": 1,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Keep one description everywhere",
+        "모든 곳에 같은 소개 문구"
+      ],
+      "body": [
+        "Slidemill lists 968 URLs in its sitemap, including 33 niche example pages, 54 guides and 54 comparisons, while its directory profiles are the part a buyer sees off-site. With no listing owner, the same product can end up described three ways with old prices.",
+        "슬라이드밀 sitemap에는 33개 니치 예시, 54개 가이드, 54개 비교를 포함해 968개 URL이 있습니다. 반면 구매자가 사이트 밖에서 보는 것은 디렉터리 프로필입니다. 담당자가 없으면 같은 제품이 옛 가격과 함께 제각각 소개될 수 있습니다."
+      ],
+      "hypothesis": [
+        "Rolling one canonical short description and current pricing to the top directories will raise directory referral signups.",
+        "하나의 표준 소개 문구와 최신 요금을 상위 디렉터리에 적용하면 디렉터리 유입 가입이 늘어납니다."
+      ],
+      "test": [
+        "Apply the canonical copy to the top 10 directories in two waves of five, three weeks apart, and compare profile views and referral signups.",
+        "상위 10개 디렉터리에 표준 문구를 3주 간격으로 다섯 곳씩 두 차례 적용하고 프로필 조회와 유입 가입을 비교합니다."
+      ],
+      "kpi": [
+        "Directory referral signups per wave.",
+        "차수별 디렉터리 유입 가입 수."
+      ],
+      "guardrail": [
+        "Every profile states the same Core €29.99 and Pro €69.99 plans.",
+        "모든 프로필이 Core €29.99, Pro €69.99 요금을 동일하게 표기."
+      ],
+      "evidence": {
+        "audit": [
+          "listing-inconsistency",
+          "pricing-currency-mismatch"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0
+        ],
+        "keywords": 1,
+        "competitors": true,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "slidemill|cosmance|xander se"
+    },
+    {
+      "id": "makers",
+      "name": [
+        "Slideshow makers",
+        "슬라이드쇼 제작 도구"
+      ],
+      "color": "#3f6fb5",
+      "match": "slideshow (maker|creator|generator)|carousel (maker|creator|generator)|slides? maker|tiktok slideshow|instagram (carousel|post generator)|slides maker"
+    },
+    {
+      "id": "automation",
+      "name": [
+        "Auto-posting and scheduling",
+        "자동 게시·예약"
+      ],
+      "color": "#6b5ab0",
+      "match": "auto[- ]?post|automat|schedul|best time to post|queue|posting times"
+    },
+    {
+      "id": "alternatives",
+      "name": [
+        "Alternatives and comparisons",
+        "대안·비교"
+      ],
+      "color": "#b5533c",
+      "match": "reelfarm|volume|postdom|buffer|publer|canva|capcut|alternatives?|\\bvs\\b|compar"
+    },
+    {
+      "id": "hooks",
+      "name": [
+        "Hooks and content ideas",
+        "훅·콘텐츠 아이디어"
+      ],
+      "color": "#c9772f",
+      "match": "\\bhooks?\\b|ideas|viral|trend|hashtag|engagement|save rate|more views"
+    },
+    {
+      "id": "research",
+      "name": [
+        "Data studies and research",
+        "데이터 스터디·리서치"
+      ],
+      "color": "#2f7a86",
+      "match": "data study|\\bresearch\\b|benchmark|dataset|median|statistics?"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#8b8f98",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "makers",
+    "automation",
+    "alternatives",
+    "hooks",
+    "research",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}
